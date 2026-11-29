@@ -1,6 +1,134 @@
 {
-  "generated_at": "2026-11-28T23:43:02.974301+00:00",
+  "generated_at": "2026-11-29T06:10:24.584342+00:00",
   "has_previous": true,
-  "risers": [],
-  "fallers": []
+  "risers": [
+    {
+      "id": 166,
+      "web_name": "N.Jackson",
+      "team_short": "AVL",
+      "position": "FWD",
+      "now_cost": 73,
+      "prev_ev": 24.27,
+      "current_ev": 24.45,
+      "ev_delta": 0.18,
+      "why": [
+        "Expected to start (a regular starter based on recent form) (~83 min when playing)",
+        "Underlying output: 0.54 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 591,
+      "web_name": "Enciso",
+      "team_short": "IPS",
+      "position": "MID",
+      "now_cost": 55,
+      "prev_ev": 23.06,
+      "current_ev": 23.15,
+      "ev_delta": 0.09,
+      "why": [
+        "Availability flagged: 100% chance of playing (~84 min when playing)",
+        "Underlying output: 0.43 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 313,
+      "web_name": "Clarke",
+      "team_short": "IPS",
+      "position": "MID",
+      "now_cost": 52,
+      "prev_ev": 6.89,
+      "current_ev": 6.94,
+      "ev_delta": 0.05,
+      "why": [
+        "Expected to start (a fringe player based on recent form) (~95 min when playing)",
+        "Underlying output: 0.39 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 47,
+      "web_name": "Kamara",
+      "team_short": "AVL",
+      "position": "MID",
+      "now_cost": 50,
+      "prev_ev": 16.87,
+      "current_ev": 16.91,
+      "ev_delta": 0.04,
+      "why": [
+        "Availability flagged: 100% chance of playing (~84 min when playing)",
+        "Underlying output: 0.08 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 32,
+      "web_name": "Cash",
+      "team_short": "AVL",
+      "position": "DEF",
+      "now_cost": 43,
+      "prev_ev": 11.94,
+      "current_ev": 11.95,
+      "ev_delta": 0.01,
+      "why": [
+        "Availability flagged: 100% chance of playing (~89 min when playing)",
+        "31% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 37,
+      "web_name": "Lindel\u00f6f",
+      "team_short": "AVL",
+      "position": "DEF",
+      "now_cost": 45,
+      "prev_ev": 16.6,
+      "current_ev": 16.61,
+      "ev_delta": 0.01,
+      "why": [
+        "Availability flagged: 100% chance of playing (~94 min when playing)",
+        "31% average clean-sheet chance over the next 6 GWs"
+      ]
+    }
+  ],
+  "fallers": [
+    {
+      "id": 305,
+      "web_name": "Davis",
+      "team_short": "IPS",
+      "position": "DEF",
+      "now_cost": 40,
+      "prev_ev": 21.0,
+      "current_ev": 20.75,
+      "ev_delta": -0.25,
+      "why": [
+        "Availability flagged: 100% chance of playing (~86 min when playing)",
+        "22% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 630,
+      "web_name": "Harwood-Bellis",
+      "team_short": "AVL",
+      "position": "DEF",
+      "now_cost": 45,
+      "prev_ev": 5.77,
+      "current_ev": 5.72,
+      "ev_delta": -0.05,
+      "why": [
+        "Expected to start (a fringe player based on recent form) (~88 min when playing)",
+        "31% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 304,
+      "web_name": "O'Shea",
+      "team_short": "IPS",
+      "position": "DEF",
+      "now_cost": 40,
+      "prev_ev": 16.53,
+      "current_ev": 16.5,
+      "ev_delta": -0.03,
+      "why": [
+        "Expected to start (a regular starter based on recent form) (~90 min when playing)",
+        "22% average clean-sheet chance over the next 6 GWs"
+      ]
+    }
+  ]
 }
