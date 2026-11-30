@@ -1,287 +1,105 @@
 {
-  "generated_at": "2026-11-29T23:47:10.430181+00:00",
+  "generated_at": "2026-11-30T00:51:48.948480+00:00",
   "has_previous": true,
   "risers": [
     {
-      "id": 137,
-      "web_name": "Tzimas",
-      "team_short": "BHA",
-      "position": "FWD",
-      "now_cost": 54,
-      "prev_ev": 0.0,
-      "current_ev": 0.96,
-      "ev_delta": 0.96,
-      "why": [
-        "Availability flagged: Lack of match fitness - 25% chance of playing (~75 min when playing)",
-        "Average run of fixtures (avg FDR 2.8 over next 6 GWs)"
-      ]
-    },
-    {
-      "id": 595,
-      "web_name": "Gozo",
-      "team_short": "CRY",
+      "id": 557,
+      "web_name": "Tzolis",
+      "team_short": "ARS",
       "position": "MID",
-      "now_cost": 48,
-      "prev_ev": 1.18,
-      "current_ev": 1.58,
-      "ev_delta": 0.4,
+      "now_cost": 61,
+      "prev_ev": 10.95,
+      "current_ev": 11.11,
+      "ev_delta": 0.16,
       "why": [
-        "Expected to start (unproven / very little senior game time) (~75 min when playing)",
+        "Availability flagged: 100% chance of playing (~75 min when playing)",
         "Underlying output: 0.14 combined xG+xA per 90 minutes"
       ]
     },
     {
-      "id": 566,
-      "web_name": "Silva",
-      "team_short": "BOU",
-      "position": "DEF",
-      "now_cost": 51,
-      "prev_ev": 21.19,
-      "current_ev": 21.5,
-      "ev_delta": 0.31,
-      "why": [
-        "Expected to start (a regular starter based on recent form) (~75 min when playing)",
-        "30% average clean-sheet chance over the next 6 GWs"
-      ]
-    },
-    {
-      "id": 268,
-      "web_name": "King",
-      "team_short": "FUL",
+      "id": 400,
+      "web_name": "Doku",
+      "team_short": "MCI",
       "position": "MID",
-      "now_cost": 53,
-      "prev_ev": 20.54,
-      "current_ev": 20.74,
-      "ev_delta": 0.2,
+      "now_cost": 75,
+      "prev_ev": 15.39,
+      "current_ev": 15.53,
+      "ev_delta": 0.14,
       "why": [
-        "Availability flagged: 100% chance of playing (~86 min when playing)",
-        "Underlying output: 0.30 combined xG+xA per 90 minutes"
+        "Availability flagged: 100% chance of playing (~93 min when playing)",
+        "Underlying output: 0.44 combined xG+xA per 90 minutes"
       ]
     },
     {
-      "id": 533,
-      "web_name": "Mukiele",
-      "team_short": "SUN",
+      "id": 4,
+      "web_name": "Gabriel",
+      "team_short": "ARS",
       "position": "DEF",
-      "now_cost": 53,
-      "prev_ev": 18.5,
-      "current_ev": 18.65,
-      "ev_delta": 0.15,
-      "why": [
-        "Availability flagged: 100% chance of playing (~87 min when playing)",
-        "23% average clean-sheet chance over the next 6 GWs"
-      ]
-    },
-    {
-      "id": 68,
-      "web_name": "Tavernier",
-      "team_short": "BOU",
-      "position": "MID",
-      "now_cost": 68,
-      "prev_ev": 32.26,
-      "current_ev": 32.39,
-      "ev_delta": 0.13,
-      "why": [
-        "Expected to start (a regular starter based on recent form) (~90 min when playing)",
-        "Underlying output: 0.62 combined xG+xA per 90 minutes"
-      ]
-    },
-    {
-      "id": 449,
-      "web_name": "Hall",
-      "team_short": "NEW",
-      "position": "DEF",
-      "now_cost": 51,
-      "prev_ev": 20.83,
-      "current_ev": 20.96,
-      "ev_delta": 0.13,
-      "why": [
-        "Availability flagged: 100% chance of playing (~91 min when playing)",
-        "23% average clean-sheet chance over the next 6 GWs"
-      ]
-    },
-    {
-      "id": 125,
-      "web_name": "Georginio",
-      "team_short": "BHA",
-      "position": "FWD",
-      "now_cost": 52,
-      "prev_ev": 6.64,
-      "current_ev": 6.76,
-      "ev_delta": 0.12,
-      "why": [
-        "Availability flagged: 100% chance of playing (~88 min when playing)",
-        "Capped upside: 0.45 xGI/90 is strong, but rarely reaching 60' limits defensive/clean-sheet/bonus points"
-      ]
-    },
-    {
-      "id": 222,
-      "web_name": "Strand Larsen",
-      "team_short": "CRY",
-      "position": "FWD",
-      "now_cost": 59,
-      "prev_ev": 13.27,
-      "current_ev": 13.35,
-      "ev_delta": 0.08,
-      "why": [
-        "Availability flagged: 100% chance of playing (~88 min when playing)",
-        "Underlying output: 0.36 combined xG+xA per 90 minutes"
-      ]
-    },
-    {
-      "id": 113,
-      "web_name": "F.Kad\u0131o\u011flu",
-      "team_short": "BHA",
-      "position": "DEF",
-      "now_cost": 43,
-      "prev_ev": 11.65,
-      "current_ev": 11.71,
+      "now_cost": 81,
+      "prev_ev": 23.08,
+      "current_ev": 23.14,
       "ev_delta": 0.06,
       "why": [
-        "Availability flagged: 100% chance of playing (~92 min when playing)",
-        "26% average clean-sheet chance over the next 6 GWs"
+        "Expected to start (a regular starter based on recent form) (~89 min when playing)",
+        "28% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 17,
+      "web_name": "Merino",
+      "team_short": "ARS",
+      "position": "MID",
+      "now_cost": 56,
+      "prev_ev": 7.16,
+      "current_ev": 7.22,
+      "ev_delta": 0.06,
+      "why": [
+        "Expected to start (a fringe player based on recent form) (~95 min when playing)",
+        "Capped upside: 0.44 xGI/90 is strong, but rarely reaching 60' limits defensive/clean-sheet/bonus points"
       ]
     }
   ],
   "fallers": [
     {
-      "id": 455,
-      "web_name": "Tonali",
-      "team_short": "TOT",
-      "position": "MID",
-      "now_cost": 53,
-      "prev_ev": 19.09,
-      "current_ev": 18.66,
-      "ev_delta": -0.43,
-      "why": [
-        "Availability flagged: 100% chance of playing (~86 min when playing)",
-        "Underlying output: 0.22 combined xG+xA per 90 minutes"
-      ]
-    },
-    {
-      "id": 127,
-      "web_name": "Gomez",
-      "team_short": "BHA",
-      "position": "MID",
-      "now_cost": 51,
-      "prev_ev": 25.55,
-      "current_ev": 25.33,
-      "ev_delta": -0.22,
-      "why": [
-        "Expected to start (a regular starter based on recent form) (~86 min when playing)",
-        "Underlying output: 0.34 combined xG+xA per 90 minutes"
-      ]
-    },
-    {
-      "id": 635,
-      "web_name": "Larsson",
-      "team_short": "FUL",
-      "position": "MID",
-      "now_cost": 50,
-      "prev_ev": 3.23,
-      "current_ev": 3.15,
-      "ev_delta": -0.08,
-      "why": [
-        "Availability flagged: 100% chance of playing (~75 min when playing)",
-        "Underlying output: 0.10 combined xG+xA per 90 minutes"
-      ]
-    },
-    {
-      "id": 454,
-      "web_name": "Elanga",
-      "team_short": "NEW",
-      "position": "MID",
-      "now_cost": 60,
-      "prev_ev": 12.38,
-      "current_ev": 12.32,
-      "ev_delta": -0.06,
+      "id": 411,
+      "web_name": "Haaland",
+      "team_short": "MCI",
+      "position": "FWD",
+      "now_cost": 157,
+      "prev_ev": 34.91,
+      "current_ev": 34.73,
+      "ev_delta": -0.18,
       "why": [
         "Availability flagged: 100% chance of playing (~88 min when playing)",
-        "Underlying output: 0.29 combined xG+xA per 90 minutes"
+        "Underlying output: 0.89 combined xG+xA per 90 minutes"
       ]
     },
     {
-      "id": 204,
-      "web_name": "Mitchell",
-      "team_short": "CRY",
-      "position": "DEF",
-      "now_cost": 44,
-      "prev_ev": 19.06,
-      "current_ev": 19.01,
-      "ev_delta": -0.05,
-      "why": [
-        "Expected to start (a regular starter based on recent form) (~87 min when playing)",
-        "21% average clean-sheet chance over the next 6 GWs"
-      ]
-    },
-    {
-      "id": 289,
-      "web_name": "Crooks",
-      "team_short": "HUL",
-      "position": "MID",
-      "now_cost": 44,
-      "prev_ev": 4.79,
-      "current_ev": 4.75,
-      "ev_delta": -0.04,
-      "why": [
-        "Availability flagged: 100% chance of playing (~75 min when playing)",
-        "Underlying output: 0.03 combined xG+xA per 90 minutes"
-      ]
-    },
-    {
-      "id": 295,
-      "web_name": "McBurnie",
-      "team_short": "HUL",
-      "position": "FWD",
-      "now_cost": 55,
-      "prev_ev": 19.87,
-      "current_ev": 19.83,
-      "ev_delta": -0.04,
-      "why": [
-        "Expected to start (a regular starter based on recent form) (~85 min when playing)",
-        "Underlying output: 0.39 combined xG+xA per 90 minutes"
-      ]
-    },
-    {
-      "id": 545,
-      "web_name": "Sadiki",
-      "team_short": "SUN",
-      "position": "MID",
-      "now_cost": 48,
-      "prev_ev": 15.77,
-      "current_ev": 15.74,
-      "ev_delta": -0.03,
-      "why": [
-        "Expected to start (a regular starter based on recent form) (~88 min when playing)",
-        "Underlying output: 0.08 combined xG+xA per 90 minutes"
-      ]
-    },
-    {
-      "id": 391,
-      "web_name": "Gvardiol",
+      "id": 616,
+      "web_name": "Bouaddi",
       "team_short": "MCI",
-      "position": "DEF",
+      "position": "MID",
       "now_cost": 55,
-      "prev_ev": 18.93,
-      "current_ev": 18.91,
-      "ev_delta": -0.02,
+      "prev_ev": 4.71,
+      "current_ev": 4.67,
+      "ev_delta": -0.04,
       "why": [
-        "Availability flagged: 100% chance of playing (~89 min when playing)",
-        "28% average clean-sheet chance over the next 6 GWs"
+        "Expected to start (a fringe player based on recent form) (~75 min when playing)",
+        "Underlying output: 0.05 combined xG+xA per 90 minutes"
       ]
     },
     {
-      "id": 464,
-      "web_name": "Wissa",
-      "team_short": "NEW",
+      "id": 25,
+      "web_name": "Gy\u00f6keres",
+      "team_short": "ARS",
       "position": "FWD",
-      "now_cost": 58,
-      "prev_ev": 17.48,
-      "current_ev": 17.46,
-      "ev_delta": -0.02,
+      "now_cost": 70,
+      "prev_ev": 7.04,
+      "current_ev": 7.03,
+      "ev_delta": -0.01,
       "why": [
-        "Expected to start (a rotation risk based on recent form) (~91 min when playing)",
-        "Underlying output: 0.57 combined xG+xA per 90 minutes"
+        "Expected to start (a fringe player based on recent form) (~85 min when playing)",
+        "Capped upside: 0.59 xGI/90 is strong, but rarely reaching 60' limits defensive/clean-sheet/bonus points"
       ]
     }
   ]
