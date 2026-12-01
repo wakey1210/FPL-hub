@@ -1,6 +1,77 @@
 {
-  "generated_at": "2026-11-30T23:16:22.610290+00:00",
+  "generated_at": "2026-12-01T14:54:00.198271+00:00",
   "has_previous": true,
   "risers": [],
-  "fallers": []
+  "fallers": [
+    {
+      "id": 116,
+      "web_name": "Dunk",
+      "team_short": "BHA",
+      "position": "DEF",
+      "now_cost": 45,
+      "prev_ev": 10.85,
+      "current_ev": 0.0,
+      "ev_delta": -10.85,
+      "why": [
+        "Availability flagged: Unspecified injury - Unknown return date",
+        "26% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 108,
+      "web_name": "Wilson",
+      "team_short": "BRE",
+      "position": "FWD",
+      "now_cost": 53,
+      "prev_ev": 6.97,
+      "current_ev": 0.0,
+      "ev_delta": -6.97,
+      "why": [
+        "Availability flagged: Ankle injury - Expected back 5 Dec",
+        "Underlying output: 0.58 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 371,
+      "web_name": "Gravenberch",
+      "team_short": "LIV",
+      "position": "MID",
+      "now_cost": 58,
+      "prev_ev": 5.12,
+      "current_ev": 0.0,
+      "ev_delta": -5.12,
+      "why": [
+        "Availability flagged: Foot injury - Unknown return date",
+        "Underlying output: 0.11 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 21,
+      "web_name": "N\u00f8rgaard",
+      "team_short": "EVE",
+      "position": "MID",
+      "now_cost": 48,
+      "prev_ev": 2.27,
+      "current_ev": 0.0,
+      "ev_delta": -2.27,
+      "why": [
+        "Availability flagged: Achilles injury - Unknown return date",
+        "Underlying output: 0.19 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 561,
+      "web_name": "Anselmino",
+      "team_short": "CHE",
+      "position": "DEF",
+      "now_cost": 45,
+      "prev_ev": 0.35,
+      "current_ev": 0.0,
+      "ev_delta": -0.35,
+      "why": [
+        "Availability flagged: Unspecified injury - Unknown return date",
+        "26% average clean-sheet chance over the next 6 GWs"
+      ]
+    }
+  ]
 }
