@@ -1,14 +1,100 @@
 [
   {
+    "team_short": "ARS",
+    "team_name": "Arsenal",
+    "fixtures": [
+      {
+        "event": 14,
+        "opponent_short": "TOT",
+        "is_home": false,
+        "fdr": 3
+      },
+      {
+        "event": 15,
+        "opponent_short": "BOU",
+        "is_home": true,
+        "fdr": 3
+      },
+      {
+        "event": 16,
+        "opponent_short": "MUN",
+        "is_home": true,
+        "fdr": 3
+      },
+      {
+        "event": 17,
+        "opponent_short": "CRY",
+        "is_home": false,
+        "fdr": 2
+      },
+      {
+        "event": 18,
+        "opponent_short": "FUL",
+        "is_home": false,
+        "fdr": 3
+      },
+      {
+        "event": 19,
+        "opponent_short": "IPS",
+        "is_home": true,
+        "fdr": 2
+      }
+    ],
+    "avg_fdr": 2.67,
+    "double_events": [],
+    "blank_events": [],
+    "unscheduled_count": 0
+  },
+  {
+    "team_short": "BRE",
+    "team_name": "Brentford",
+    "fixtures": [
+      {
+        "event": 14,
+        "opponent_short": "MCI",
+        "is_home": true,
+        "fdr": 4
+      },
+      {
+        "event": 15,
+        "opponent_short": "FUL",
+        "is_home": false,
+        "fdr": 3
+      },
+      {
+        "event": 16,
+        "opponent_short": "NEW",
+        "is_home": true,
+        "fdr": 3
+      },
+      {
+        "event": 17,
+        "opponent_short": "IPS",
+        "is_home": false,
+        "fdr": 2
+      },
+      {
+        "event": 18,
+        "opponent_short": "COV",
+        "is_home": false,
+        "fdr": 2
+      },
+      {
+        "event": 19,
+        "opponent_short": "CRY",
+        "is_home": true,
+        "fdr": 2
+      }
+    ],
+    "avg_fdr": 2.67,
+    "double_events": [],
+    "blank_events": [],
+    "unscheduled_count": 0
+  },
+  {
     "team_short": "BHA",
     "team_name": "Brighton",
     "fixtures": [
-      {
-        "event": 13,
-        "opponent_short": "BOU",
-        "is_home": false,
-        "fdr": 4
-      },
       {
         "event": 14,
         "opponent_short": "NFO",
@@ -37,6 +123,150 @@
         "event": 18,
         "opponent_short": "TOT",
         "is_home": false,
+        "fdr": 3
+      },
+      {
+        "event": 19,
+        "opponent_short": "MUN",
+        "is_home": true,
+        "fdr": 3
+      }
+    ],
+    "avg_fdr": 2.67,
+    "double_events": [],
+    "blank_events": [],
+    "unscheduled_count": 0
+  },
+  {
+    "team_short": "LEE",
+    "team_name": "Leeds",
+    "fixtures": [
+      {
+        "event": 14,
+        "opponent_short": "IPS",
+        "is_home": true,
+        "fdr": 2
+      },
+      {
+        "event": 15,
+        "opponent_short": "LIV",
+        "is_home": false,
+        "fdr": 4
+      },
+      {
+        "event": 16,
+        "opponent_short": "FUL",
+        "is_home": true,
+        "fdr": 2
+      },
+      {
+        "event": 17,
+        "opponent_short": "AVL",
+        "is_home": false,
+        "fdr": 3
+      },
+      {
+        "event": 18,
+        "opponent_short": "HUL",
+        "is_home": false,
+        "fdr": 2
+      },
+      {
+        "event": 19,
+        "opponent_short": "EVE",
+        "is_home": true,
+        "fdr": 3
+      }
+    ],
+    "avg_fdr": 2.67,
+    "double_events": [],
+    "blank_events": [],
+    "unscheduled_count": 0
+  },
+  {
+    "team_short": "SUN",
+    "team_name": "Sunderland",
+    "fixtures": [
+      {
+        "event": 14,
+        "opponent_short": "NEW",
+        "is_home": false,
+        "fdr": 3
+      },
+      {
+        "event": 15,
+        "opponent_short": "NFO",
+        "is_home": true,
+        "fdr": 3
+      },
+      {
+        "event": 16,
+        "opponent_short": "CRY",
+        "is_home": true,
+        "fdr": 2
+      },
+      {
+        "event": 17,
+        "opponent_short": "EVE",
+        "is_home": false,
+        "fdr": 3
+      },
+      {
+        "event": 18,
+        "opponent_short": "MUN",
+        "is_home": false,
+        "fdr": 3
+      },
+      {
+        "event": 19,
+        "opponent_short": "HUL",
+        "is_home": true,
+        "fdr": 2
+      }
+    ],
+    "avg_fdr": 2.67,
+    "double_events": [],
+    "blank_events": [],
+    "unscheduled_count": 0
+  },
+  {
+    "team_short": "BOU",
+    "team_name": "Bournemouth",
+    "fixtures": [
+      {
+        "event": 14,
+        "opponent_short": "HUL",
+        "is_home": true,
+        "fdr": 2
+      },
+      {
+        "event": 15,
+        "opponent_short": "ARS",
+        "is_home": false,
+        "fdr": 5
+      },
+      {
+        "event": 16,
+        "opponent_short": "COV",
+        "is_home": true,
+        "fdr": 2
+      },
+      {
+        "event": 17,
+        "opponent_short": "TOT",
+        "is_home": false,
+        "fdr": 3
+      },
+      {
+        "event": 18,
+        "opponent_short": "CRY",
+        "is_home": false,
+        "fdr": 2
+      },
+      {
+        "event": 19,
+        "opponent_short": "AVL",
+        "is_home": true,
         "fdr": 3
       }
     ],
@@ -50,12 +280,6 @@
     "team_name": "Everton",
     "fixtures": [
       {
-        "event": 13,
-        "opponent_short": "AVL",
-        "is_home": false,
-        "fdr": 3
-      },
-      {
         "event": 14,
         "opponent_short": "FUL",
         "is_home": true,
@@ -84,6 +308,12 @@
         "opponent_short": "MCI",
         "is_home": true,
         "fdr": 4
+      },
+      {
+        "event": 19,
+        "opponent_short": "LEE",
+        "is_home": false,
+        "fdr": 3
       }
     ],
     "avg_fdr": 2.83,
@@ -96,12 +326,6 @@
     "team_name": "Liverpool",
     "fixtures": [
       {
-        "event": 13,
-        "opponent_short": "SUN",
-        "is_home": true,
-        "fdr": 2
-      },
-      {
         "event": 14,
         "opponent_short": "CHE",
         "is_home": false,
@@ -130,6 +354,12 @@
         "opponent_short": "AVL",
         "is_home": false,
         "fdr": 3
+      },
+      {
+        "event": 19,
+        "opponent_short": "COV",
+        "is_home": true,
+        "fdr": 2
       }
     ],
     "avg_fdr": 2.83,
@@ -142,12 +372,6 @@
     "team_name": "Man Utd",
     "fixtures": [
       {
-        "event": 13,
-        "opponent_short": "NEW",
-        "is_home": false,
-        "fdr": 3
-      },
-      {
         "event": 14,
         "opponent_short": "COV",
         "is_home": true,
@@ -176,328 +400,12 @@
         "opponent_short": "SUN",
         "is_home": true,
         "fdr": 2
-      }
-    ],
-    "avg_fdr": 2.83,
-    "double_events": [],
-    "blank_events": [],
-    "unscheduled_count": 0
-  },
-  {
-    "team_short": "ARS",
-    "team_name": "Arsenal",
-    "fixtures": [
-      {
-        "event": 13,
-        "opponent_short": "BRE",
-        "is_home": false,
-        "fdr": 4
       },
       {
-        "event": 14,
-        "opponent_short": "TOT",
-        "is_home": false,
-        "fdr": 3
-      },
-      {
-        "event": 15,
-        "opponent_short": "BOU",
-        "is_home": true,
-        "fdr": 3
-      },
-      {
-        "event": 16,
-        "opponent_short": "MUN",
-        "is_home": true,
-        "fdr": 3
-      },
-      {
-        "event": 17,
-        "opponent_short": "CRY",
-        "is_home": false,
-        "fdr": 2
-      },
-      {
-        "event": 18,
-        "opponent_short": "FUL",
-        "is_home": false,
-        "fdr": 3
-      }
-    ],
-    "avg_fdr": 3.0,
-    "double_events": [],
-    "blank_events": [],
-    "unscheduled_count": 0
-  },
-  {
-    "team_short": "AVL",
-    "team_name": "Aston Villa",
-    "fixtures": [
-      {
-        "event": 13,
-        "opponent_short": "EVE",
-        "is_home": true,
-        "fdr": 3
-      },
-      {
-        "event": 14,
-        "opponent_short": "CRY",
-        "is_home": true,
-        "fdr": 2
-      },
-      {
-        "event": 15,
-        "opponent_short": "COV",
-        "is_home": false,
-        "fdr": 2
-      },
-      {
-        "event": 16,
-        "opponent_short": "CHE",
-        "is_home": false,
-        "fdr": 4
-      },
-      {
-        "event": 17,
-        "opponent_short": "LEE",
-        "is_home": true,
-        "fdr": 3
-      },
-      {
-        "event": 18,
-        "opponent_short": "LIV",
-        "is_home": true,
-        "fdr": 4
-      }
-    ],
-    "avg_fdr": 3.0,
-    "double_events": [],
-    "blank_events": [],
-    "unscheduled_count": 0
-  },
-  {
-    "team_short": "BOU",
-    "team_name": "Bournemouth",
-    "fixtures": [
-      {
-        "event": 13,
+        "event": 19,
         "opponent_short": "BHA",
-        "is_home": true,
-        "fdr": 4
-      },
-      {
-        "event": 14,
-        "opponent_short": "HUL",
-        "is_home": true,
-        "fdr": 2
-      },
-      {
-        "event": 15,
-        "opponent_short": "ARS",
-        "is_home": false,
-        "fdr": 5
-      },
-      {
-        "event": 16,
-        "opponent_short": "COV",
-        "is_home": true,
-        "fdr": 2
-      },
-      {
-        "event": 17,
-        "opponent_short": "TOT",
-        "is_home": false,
-        "fdr": 3
-      },
-      {
-        "event": 18,
-        "opponent_short": "CRY",
-        "is_home": false,
-        "fdr": 2
-      }
-    ],
-    "avg_fdr": 3.0,
-    "double_events": [],
-    "blank_events": [],
-    "unscheduled_count": 0
-  },
-  {
-    "team_short": "BRE",
-    "team_name": "Brentford",
-    "fixtures": [
-      {
-        "event": 13,
-        "opponent_short": "ARS",
-        "is_home": true,
-        "fdr": 4
-      },
-      {
-        "event": 14,
-        "opponent_short": "MCI",
-        "is_home": true,
-        "fdr": 4
-      },
-      {
-        "event": 15,
-        "opponent_short": "FUL",
-        "is_home": false,
-        "fdr": 3
-      },
-      {
-        "event": 16,
-        "opponent_short": "NEW",
-        "is_home": true,
-        "fdr": 3
-      },
-      {
-        "event": 17,
-        "opponent_short": "IPS",
-        "is_home": false,
-        "fdr": 2
-      },
-      {
-        "event": 18,
-        "opponent_short": "COV",
-        "is_home": false,
-        "fdr": 2
-      }
-    ],
-    "avg_fdr": 3.0,
-    "double_events": [],
-    "blank_events": [],
-    "unscheduled_count": 0
-  },
-  {
-    "team_short": "CHE",
-    "team_name": "Chelsea",
-    "fixtures": [
-      {
-        "event": 13,
-        "opponent_short": "CRY",
-        "is_home": true,
-        "fdr": 2
-      },
-      {
-        "event": 14,
-        "opponent_short": "LIV",
-        "is_home": true,
-        "fdr": 4
-      },
-      {
-        "event": 15,
-        "opponent_short": "MCI",
-        "is_home": false,
-        "fdr": 5
-      },
-      {
-        "event": 16,
-        "opponent_short": "AVL",
-        "is_home": true,
-        "fdr": 3
-      },
-      {
-        "event": 17,
-        "opponent_short": "COV",
-        "is_home": false,
-        "fdr": 2
-      },
-      {
-        "event": 18,
-        "opponent_short": "IPS",
-        "is_home": false,
-        "fdr": 2
-      }
-    ],
-    "avg_fdr": 3.0,
-    "double_events": [],
-    "blank_events": [],
-    "unscheduled_count": 0
-  },
-  {
-    "team_short": "LEE",
-    "team_name": "Leeds",
-    "fixtures": [
-      {
-        "event": 13,
-        "opponent_short": "MCI",
-        "is_home": false,
-        "fdr": 5
-      },
-      {
-        "event": 14,
-        "opponent_short": "IPS",
-        "is_home": true,
-        "fdr": 2
-      },
-      {
-        "event": 15,
-        "opponent_short": "LIV",
         "is_home": false,
         "fdr": 4
-      },
-      {
-        "event": 16,
-        "opponent_short": "FUL",
-        "is_home": true,
-        "fdr": 2
-      },
-      {
-        "event": 17,
-        "opponent_short": "AVL",
-        "is_home": false,
-        "fdr": 3
-      },
-      {
-        "event": 18,
-        "opponent_short": "HUL",
-        "is_home": false,
-        "fdr": 2
-      }
-    ],
-    "avg_fdr": 3.0,
-    "double_events": [],
-    "blank_events": [],
-    "unscheduled_count": 0
-  },
-  {
-    "team_short": "NEW",
-    "team_name": "Newcastle",
-    "fixtures": [
-      {
-        "event": 13,
-        "opponent_short": "MUN",
-        "is_home": true,
-        "fdr": 3
-      },
-      {
-        "event": 14,
-        "opponent_short": "SUN",
-        "is_home": true,
-        "fdr": 2
-      },
-      {
-        "event": 15,
-        "opponent_short": "IPS",
-        "is_home": false,
-        "fdr": 2
-      },
-      {
-        "event": 16,
-        "opponent_short": "BRE",
-        "is_home": false,
-        "fdr": 4
-      },
-      {
-        "event": 17,
-        "opponent_short": "MCI",
-        "is_home": true,
-        "fdr": 4
-      },
-      {
-        "event": 18,
-        "opponent_short": "NFO",
-        "is_home": true,
-        "fdr": 3
       }
     ],
     "avg_fdr": 3.0,
@@ -510,12 +418,6 @@
     "team_name": "Nott'm Forest",
     "fixtures": [
       {
-        "event": 13,
-        "opponent_short": "HUL",
-        "is_home": false,
-        "fdr": 2
-      },
-      {
         "event": 14,
         "opponent_short": "BHA",
         "is_home": true,
@@ -544,6 +446,12 @@
         "opponent_short": "NEW",
         "is_home": false,
         "fdr": 3
+      },
+      {
+        "event": 19,
+        "opponent_short": "FUL",
+        "is_home": true,
+        "fdr": 2
       }
     ],
     "avg_fdr": 3.0,
@@ -552,88 +460,88 @@
     "unscheduled_count": 0
   },
   {
-    "team_short": "SUN",
-    "team_name": "Sunderland",
+    "team_short": "AVL",
+    "team_name": "Aston Villa",
     "fixtures": [
       {
-        "event": 13,
-        "opponent_short": "LIV",
-        "is_home": false,
-        "fdr": 4
-      },
-      {
         "event": 14,
-        "opponent_short": "NEW",
-        "is_home": false,
-        "fdr": 3
-      },
-      {
-        "event": 15,
-        "opponent_short": "NFO",
-        "is_home": true,
-        "fdr": 3
-      },
-      {
-        "event": 16,
         "opponent_short": "CRY",
         "is_home": true,
         "fdr": 2
       },
       {
-        "event": 17,
-        "opponent_short": "EVE",
+        "event": 15,
+        "opponent_short": "COV",
         "is_home": false,
+        "fdr": 2
+      },
+      {
+        "event": 16,
+        "opponent_short": "CHE",
+        "is_home": false,
+        "fdr": 4
+      },
+      {
+        "event": 17,
+        "opponent_short": "LEE",
+        "is_home": true,
         "fdr": 3
       },
       {
         "event": 18,
-        "opponent_short": "MUN",
+        "opponent_short": "LIV",
+        "is_home": true,
+        "fdr": 4
+      },
+      {
+        "event": 19,
+        "opponent_short": "BOU",
         "is_home": false,
-        "fdr": 3
+        "fdr": 4
       }
     ],
-    "avg_fdr": 3.0,
+    "avg_fdr": 3.17,
     "double_events": [],
     "blank_events": [],
     "unscheduled_count": 0
   },
   {
-    "team_short": "COV",
-    "team_name": "Coventry City",
+    "team_short": "CHE",
+    "team_name": "Chelsea",
     "fixtures": [
       {
-        "event": 13,
-        "opponent_short": "IPS",
-        "is_home": true,
-        "fdr": 2
-      },
-      {
         "event": 14,
-        "opponent_short": "MUN",
-        "is_home": false,
-        "fdr": 3
+        "opponent_short": "LIV",
+        "is_home": true,
+        "fdr": 4
       },
       {
         "event": 15,
+        "opponent_short": "MCI",
+        "is_home": false,
+        "fdr": 5
+      },
+      {
+        "event": 16,
         "opponent_short": "AVL",
         "is_home": true,
         "fdr": 3
       },
       {
-        "event": 16,
-        "opponent_short": "BOU",
-        "is_home": false,
-        "fdr": 4
-      },
-      {
         "event": 17,
-        "opponent_short": "CHE",
-        "is_home": true,
-        "fdr": 4
+        "opponent_short": "COV",
+        "is_home": false,
+        "fdr": 2
       },
       {
         "event": 18,
-        "opponent_short": "BRE",
+        "opponent_short": "IPS",
+        "is_home": false,
+        "fdr": 2
+      },
+      {
+        "event": 19,
+        "opponent_short": "NEW",
         "is_home": true,
         "fdr": 3
       }
@@ -644,44 +552,44 @@
     "unscheduled_count": 0
   },
   {
-    "team_short": "IPS",
-    "team_name": "Ipswich Town",
+    "team_short": "FUL",
+    "team_name": "Fulham",
     "fixtures": [
       {
-        "event": 13,
-        "opponent_short": "COV",
-        "is_home": false,
-        "fdr": 2
-      },
-      {
         "event": 14,
-        "opponent_short": "LEE",
+        "opponent_short": "EVE",
         "is_home": false,
         "fdr": 3
       },
       {
         "event": 15,
-        "opponent_short": "NEW",
-        "is_home": true,
-        "fdr": 3
-      },
-      {
-        "event": 16,
-        "opponent_short": "BHA",
-        "is_home": false,
-        "fdr": 4
-      },
-      {
-        "event": 17,
         "opponent_short": "BRE",
         "is_home": true,
         "fdr": 3
       },
       {
-        "event": 18,
-        "opponent_short": "CHE",
+        "event": 16,
+        "opponent_short": "LEE",
+        "is_home": false,
+        "fdr": 3
+      },
+      {
+        "event": 17,
+        "opponent_short": "BHA",
         "is_home": true,
         "fdr": 4
+      },
+      {
+        "event": 18,
+        "opponent_short": "ARS",
+        "is_home": true,
+        "fdr": 4
+      },
+      {
+        "event": 19,
+        "opponent_short": "NFO",
+        "is_home": false,
+        "fdr": 2
       }
     ],
     "avg_fdr": 3.17,
@@ -694,12 +602,6 @@
     "team_name": "Man City",
     "fixtures": [
       {
-        "event": 13,
-        "opponent_short": "LEE",
-        "is_home": true,
-        "fdr": 3
-      },
-      {
         "event": 14,
         "opponent_short": "BRE",
         "is_home": false,
@@ -728,6 +630,12 @@
         "opponent_short": "EVE",
         "is_home": false,
         "fdr": 3
+      },
+      {
+        "event": 19,
+        "opponent_short": "TOT",
+        "is_home": true,
+        "fdr": 3
       }
     ],
     "avg_fdr": 3.17,
@@ -736,43 +644,43 @@
     "unscheduled_count": 0
   },
   {
-    "team_short": "TOT",
-    "team_name": "Spurs",
+    "team_short": "NEW",
+    "team_name": "Newcastle",
     "fixtures": [
       {
-        "event": 13,
-        "opponent_short": "FUL",
+        "event": 14,
+        "opponent_short": "SUN",
         "is_home": true,
         "fdr": 2
       },
       {
-        "event": 14,
-        "opponent_short": "ARS",
-        "is_home": true,
-        "fdr": 4
-      },
-      {
         "event": 15,
-        "opponent_short": "HUL",
+        "opponent_short": "IPS",
         "is_home": false,
         "fdr": 2
       },
       {
         "event": 16,
-        "opponent_short": "LIV",
+        "opponent_short": "BRE",
         "is_home": false,
         "fdr": 4
       },
       {
         "event": 17,
-        "opponent_short": "BOU",
+        "opponent_short": "MCI",
+        "is_home": true,
+        "fdr": 4
+      },
+      {
+        "event": 18,
+        "opponent_short": "NFO",
         "is_home": true,
         "fdr": 3
       },
       {
-        "event": 18,
-        "opponent_short": "BHA",
-        "is_home": true,
+        "event": 19,
+        "opponent_short": "CHE",
+        "is_home": false,
         "fdr": 4
       }
     ],
@@ -786,12 +694,6 @@
     "team_name": "Crystal Palace",
     "fixtures": [
       {
-        "event": 13,
-        "opponent_short": "CHE",
-        "is_home": false,
-        "fdr": 4
-      },
-      {
         "event": 14,
         "opponent_short": "AVL",
         "is_home": false,
@@ -820,6 +722,12 @@
         "opponent_short": "BOU",
         "is_home": true,
         "fdr": 3
+      },
+      {
+        "event": 19,
+        "opponent_short": "BRE",
+        "is_home": false,
+        "fdr": 4
       }
     ],
     "avg_fdr": 3.33,
@@ -828,47 +736,47 @@
     "unscheduled_count": 0
   },
   {
-    "team_short": "FUL",
-    "team_name": "Fulham",
+    "team_short": "COV",
+    "team_name": "Coventry City",
     "fixtures": [
       {
-        "event": 13,
-        "opponent_short": "TOT",
-        "is_home": false,
-        "fdr": 3
-      },
-      {
         "event": 14,
-        "opponent_short": "EVE",
+        "opponent_short": "MUN",
         "is_home": false,
         "fdr": 3
       },
       {
         "event": 15,
-        "opponent_short": "BRE",
+        "opponent_short": "AVL",
         "is_home": true,
         "fdr": 3
       },
       {
         "event": 16,
-        "opponent_short": "LEE",
+        "opponent_short": "BOU",
         "is_home": false,
-        "fdr": 3
+        "fdr": 4
       },
       {
         "event": 17,
-        "opponent_short": "BHA",
+        "opponent_short": "CHE",
         "is_home": true,
         "fdr": 4
       },
       {
         "event": 18,
-        "opponent_short": "ARS",
+        "opponent_short": "BRE",
         "is_home": true,
+        "fdr": 3
+      },
+      {
+        "event": 19,
+        "opponent_short": "LIV",
+        "is_home": false,
         "fdr": 4
       }
     ],
-    "avg_fdr": 3.33,
+    "avg_fdr": 3.5,
     "double_events": [],
     "blank_events": [],
     "unscheduled_count": 0
@@ -877,12 +785,6 @@
     "team_short": "HUL",
     "team_name": "Hull City",
     "fixtures": [
-      {
-        "event": 13,
-        "opponent_short": "NFO",
-        "is_home": true,
-        "fdr": 3
-      },
       {
         "event": 14,
         "opponent_short": "BOU",
@@ -912,6 +814,104 @@
         "opponent_short": "LEE",
         "is_home": true,
         "fdr": 3
+      },
+      {
+        "event": 19,
+        "opponent_short": "SUN",
+        "is_home": false,
+        "fdr": 3
+      }
+    ],
+    "avg_fdr": 3.67,
+    "double_events": [],
+    "blank_events": [],
+    "unscheduled_count": 0
+  },
+  {
+    "team_short": "IPS",
+    "team_name": "Ipswich Town",
+    "fixtures": [
+      {
+        "event": 14,
+        "opponent_short": "LEE",
+        "is_home": false,
+        "fdr": 3
+      },
+      {
+        "event": 15,
+        "opponent_short": "NEW",
+        "is_home": true,
+        "fdr": 3
+      },
+      {
+        "event": 16,
+        "opponent_short": "BHA",
+        "is_home": false,
+        "fdr": 4
+      },
+      {
+        "event": 17,
+        "opponent_short": "BRE",
+        "is_home": true,
+        "fdr": 3
+      },
+      {
+        "event": 18,
+        "opponent_short": "CHE",
+        "is_home": true,
+        "fdr": 4
+      },
+      {
+        "event": 19,
+        "opponent_short": "ARS",
+        "is_home": false,
+        "fdr": 5
+      }
+    ],
+    "avg_fdr": 3.67,
+    "double_events": [],
+    "blank_events": [],
+    "unscheduled_count": 0
+  },
+  {
+    "team_short": "TOT",
+    "team_name": "Spurs",
+    "fixtures": [
+      {
+        "event": 14,
+        "opponent_short": "ARS",
+        "is_home": true,
+        "fdr": 4
+      },
+      {
+        "event": 15,
+        "opponent_short": "HUL",
+        "is_home": false,
+        "fdr": 2
+      },
+      {
+        "event": 16,
+        "opponent_short": "LIV",
+        "is_home": false,
+        "fdr": 4
+      },
+      {
+        "event": 17,
+        "opponent_short": "BOU",
+        "is_home": true,
+        "fdr": 3
+      },
+      {
+        "event": 18,
+        "opponent_short": "BHA",
+        "is_home": true,
+        "fdr": 4
+      },
+      {
+        "event": 19,
+        "opponent_short": "MCI",
+        "is_home": false,
+        "fdr": 5
       }
     ],
     "avg_fdr": 3.67,
