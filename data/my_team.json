@@ -4,7 +4,7 @@
   "manager_name": "Chris Wake",
   "team_name": "Wake XI",
   "has_squad": true,
-  "picks_event": 13,
+  "picks_event": 14,
   "picks": [
     {
       "element": 109,
@@ -15,23 +15,23 @@
       "element_type": 1
     },
     {
-      "element": 115,
+      "element": 8,
       "position": 2,
-      "multiplier": 1,
-      "is_captain": false,
-      "is_vice_captain": true,
-      "element_type": 2
-    },
-    {
-      "element": 204,
-      "position": 3,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
       "element_type": 2
     },
     {
-      "element": 112,
+      "element": 115,
+      "position": 3,
+      "multiplier": 1,
+      "is_captain": false,
+      "is_vice_captain": true,
+      "element_type": 2
+    },
+    {
+      "element": 31,
       "position": 4,
       "multiplier": 1,
       "is_captain": false,
@@ -39,7 +39,7 @@
       "element_type": 2
     },
     {
-      "element": 68,
+      "element": 427,
       "position": 5,
       "multiplier": 1,
       "is_captain": false,
@@ -47,16 +47,8 @@
       "element_type": 3
     },
     {
-      "element": 40,
-      "position": 6,
-      "multiplier": 1,
-      "is_captain": false,
-      "is_vice_captain": false,
-      "element_type": 3
-    },
-    {
       "element": 366,
-      "position": 7,
+      "position": 6,
       "multiplier": 2,
       "is_captain": true,
       "is_vice_captain": false,
@@ -64,6 +56,14 @@
     },
     {
       "element": 124,
+      "position": 7,
+      "multiplier": 1,
+      "is_captain": false,
+      "is_vice_captain": false,
+      "element_type": 3
+    },
+    {
+      "element": 68,
       "position": 8,
       "multiplier": 1,
       "is_captain": false,
@@ -71,16 +71,8 @@
       "element_type": 3
     },
     {
-      "element": 427,
-      "position": 9,
-      "multiplier": 1,
-      "is_captain": false,
-      "is_vice_captain": false,
-      "element_type": 3
-    },
-    {
       "element": 411,
-      "position": 10,
+      "position": 9,
       "multiplier": 1,
       "is_captain": false,
       "is_vice_captain": false,
@@ -88,6 +80,14 @@
     },
     {
       "element": 166,
+      "position": 10,
+      "multiplier": 1,
+      "is_captain": false,
+      "is_vice_captain": false,
+      "element_type": 4
+    },
+    {
+      "element": 249,
       "position": 11,
       "multiplier": 1,
       "is_captain": false,
@@ -103,23 +103,23 @@
       "element_type": 1
     },
     {
-      "element": 31,
+      "element": 453,
       "position": 13,
+      "multiplier": 0,
+      "is_captain": false,
+      "is_vice_captain": false,
+      "element_type": 3
+    },
+    {
+      "element": 112,
+      "position": 14,
       "multiplier": 0,
       "is_captain": false,
       "is_vice_captain": false,
       "element_type": 2
     },
     {
-      "element": 249,
-      "position": 14,
-      "multiplier": 0,
-      "is_captain": false,
-      "is_vice_captain": false,
-      "element_type": 4
-    },
-    {
-      "element": 8,
+      "element": 204,
       "position": 15,
       "multiplier": 0,
       "is_captain": false,
@@ -128,11 +128,11 @@
     }
   ],
   "summary": {
-    "overall_points": 821,
-    "overall_rank": 268951,
-    "gameweek_points": 56,
-    "bank": 30,
-    "team_value": 1039,
+    "overall_points": 837,
+    "overall_rank": 413825,
+    "gameweek_points": 16,
+    "bank": 49,
+    "team_value": 1038,
     "free_transfers_estimate": 1
   },
   "chips_used": [
@@ -152,8 +152,17 @@
       "event": 9
     }
   ],
-  "transfers_made_this_season": 55,
+  "transfers_made_this_season": 56,
   "transfers": [
+    {
+      "element_in": 453,
+      "element_in_cost": 62,
+      "element_out": 40,
+      "element_out_cost": 81,
+      "entry": 4809304,
+      "event": 14,
+      "time": "2026-12-04T21:34:43.187840Z"
+    },
     {
       "element_in": 366,
       "element_in_cost": 77,
@@ -845,6 +854,21 @@
       "event_transfers": 1,
       "event_transfers_cost": 0,
       "points_on_bench": 6
+    },
+    {
+      "event": 14,
+      "points": 0,
+      "total_points": 821,
+      "rank": null,
+      "rank_sort": null,
+      "overall_rank": 268949,
+      "percentile_rank": null,
+      "overall_rank_percentage": null,
+      "bank": 49,
+      "value": 1038,
+      "event_transfers": 1,
+      "event_transfers_cost": 0,
+      "points_on_bench": 0
     }
   ],
   "recent_seasons": [
