@@ -1,6 +1,148 @@
 {
-  "generated_at": "2026-12-07T02:19:13.016847+00:00",
+  "generated_at": "2026-12-07T12:50:05.753056+00:00",
   "has_previous": true,
-  "risers": [],
-  "fallers": []
+  "risers": [
+    {
+      "id": 566,
+      "web_name": "Silva",
+      "team_short": "BOU",
+      "position": "DEF",
+      "now_cost": 52,
+      "prev_ev": 20.14,
+      "current_ev": 21.52,
+      "ev_delta": 1.38,
+      "why": [
+        "Expected to start (a regular starter based on recent form) (~75 min when playing)",
+        "25% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 82,
+      "web_name": "Kelleher",
+      "team_short": "BRE",
+      "position": "GKP",
+      "now_cost": 50,
+      "prev_ev": 19.6,
+      "current_ev": 20.98,
+      "ev_delta": 1.38,
+      "why": [
+        "Expected to start (a regular starter based on recent form) (~90 min when playing)",
+        "3.3 saves per 90 minutes"
+      ]
+    },
+    {
+      "id": 129,
+      "web_name": "Ayari",
+      "team_short": "BHA",
+      "position": "MID",
+      "now_cost": 54,
+      "prev_ev": 20.92,
+      "current_ev": 21.88,
+      "ev_delta": 0.96,
+      "why": [
+        "Availability flagged: 100% chance of playing (~93 min when playing)",
+        "Underlying output: 0.30 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 455,
+      "web_name": "Tonali",
+      "team_short": "TOT",
+      "position": "MID",
+      "now_cost": 52,
+      "prev_ev": 18.57,
+      "current_ev": 19.52,
+      "ev_delta": 0.95,
+      "why": [
+        "Availability flagged: 100% chance of playing (~86 min when playing)",
+        "Underlying output: 0.22 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 656,
+      "web_name": "Mfuni",
+      "team_short": "COV",
+      "position": "DEF",
+      "now_cost": 40,
+      "prev_ev": 7.99,
+      "current_ev": 8.66,
+      "ev_delta": 0.67,
+      "why": [
+        "Expected to start (a rotation risk based on recent form) (~75 min when playing)",
+        "20% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 512,
+      "web_name": "Kudus",
+      "team_short": "TOT",
+      "position": "MID",
+      "now_cost": 65,
+      "prev_ev": 13.76,
+      "current_ev": 14.42,
+      "ev_delta": 0.66,
+      "why": [
+        "Availability flagged: 100% chance of playing (~84 min when playing)",
+        "Underlying output: 0.31 combined xG+xA per 90 minutes"
+      ]
+    }
+  ],
+  "fallers": [
+    {
+      "id": 109,
+      "web_name": "Verbruggen",
+      "team_short": "BHA",
+      "position": "GKP",
+      "now_cost": 48,
+      "prev_ev": 21.04,
+      "current_ev": 19.66,
+      "ev_delta": -1.38,
+      "why": [
+        "Expected to start (a regular starter based on recent form) (~90 min when playing)",
+        "2.7 saves per 90 minutes"
+      ]
+    },
+    {
+      "id": 304,
+      "web_name": "O'Shea",
+      "team_short": "IPS",
+      "position": "DEF",
+      "now_cost": 39,
+      "prev_ev": 18.39,
+      "current_ev": 17.01,
+      "ev_delta": -1.38,
+      "why": [
+        "Expected to start (a regular starter based on recent form) (~90 min when playing)",
+        "22% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 88,
+      "web_name": "Kayode",
+      "team_short": "BRE",
+      "position": "DEF",
+      "now_cost": 45,
+      "prev_ev": 19.17,
+      "current_ev": 18.23,
+      "ev_delta": -0.94,
+      "why": [
+        "Expected to start (a regular starter based on recent form) (~88 min when playing)",
+        "27% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 210,
+      "web_name": "Wharton",
+      "team_short": "CRY",
+      "position": "MID",
+      "now_cost": 53,
+      "prev_ev": 18.13,
+      "current_ev": 17.2,
+      "ev_delta": -0.93,
+      "why": [
+        "Availability flagged: 100% chance of playing (~86 min when playing)",
+        "Underlying output: 0.18 combined xG+xA per 90 minutes"
+      ]
+    }
+  ]
 }
