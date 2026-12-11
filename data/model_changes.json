@@ -1,20 +1,77 @@
 {
-  "generated_at": "2026-12-10T09:14:56.965312+00:00",
+  "generated_at": "2026-12-11T05:28:58.105996+00:00",
   "has_previous": true,
-  "risers": [],
+  "risers": [
+    {
+      "id": 514,
+      "web_name": "Tel",
+      "team_short": "TOT",
+      "position": "MID",
+      "now_cost": 56,
+      "prev_ev": 0.0,
+      "current_ev": 6.64,
+      "ev_delta": 6.64,
+      "why": [
+        "Availability flagged: 100% chance of playing (~95 min when playing)",
+        "Underlying output: 0.28 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 340,
+      "web_name": "Gelhardt",
+      "team_short": "HUL",
+      "position": "MID",
+      "now_cost": 50,
+      "prev_ev": 0.0,
+      "current_ev": 4.48,
+      "ev_delta": 4.48,
+      "why": [
+        "Availability flagged: Thigh injury - 50% chance of playing (~75 min when playing)",
+        "Underlying output: 0.27 combined xG+xA per 90 minutes"
+      ]
+    }
+  ],
   "fallers": [
     {
-      "id": 356,
-      "web_name": "Virgil",
-      "team_short": "LIV",
-      "position": "DEF",
-      "now_cost": 65,
-      "prev_ev": 22.76,
-      "current_ev": 18.57,
-      "ev_delta": -4.19,
+      "id": 576,
+      "web_name": "Stroud",
+      "team_short": "HUL",
+      "position": "MID",
+      "now_cost": 49,
+      "prev_ev": 3.93,
+      "current_ev": 0.0,
+      "ev_delta": -3.93,
       "why": [
-        "Availability flagged: Knee injury - 75% chance of playing (~90 min when playing)",
-        "36% average clean-sheet chance over the next 6 GWs"
+        "Availability flagged: Calf injury - Unknown return date",
+        "Underlying output: 0.04 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 545,
+      "web_name": "Sadiki",
+      "team_short": "SUN",
+      "position": "MID",
+      "now_cost": 48,
+      "prev_ev": 16.43,
+      "current_ev": 13.38,
+      "ev_delta": -3.05,
+      "why": [
+        "Availability flagged: Unspecified injury - 75% chance of playing (~88 min when playing)",
+        "Underlying output: 0.08 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 450,
+      "web_name": "Livramento",
+      "team_short": "NEW",
+      "position": "DEF",
+      "now_cost": 48,
+      "prev_ev": 2.77,
+      "current_ev": 0.0,
+      "ev_delta": -2.77,
+      "why": [
+        "Availability flagged: Hamstring injury - Unknown return date",
+        "20% average clean-sheet chance over the next 6 GWs"
       ]
     }
   ]
