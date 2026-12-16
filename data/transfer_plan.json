@@ -15,20 +15,20 @@
       ],
       "hit_cost": 0,
       "chip_played": null,
-      "projected_gain": 21.96,
+      "projected_gain": 22.75,
       "free_transfers_after": 1,
       "bank_after": 11,
-      "rationale": "Expected to start (a regular starter based on recent form) (~89 min when playing) \u2014 OUT Mitchell \u2192 IN Gabriel (+14.5 EV); Availability flagged: 100% chance of playing (~87 min when playing) \u2014 OUT Van Hecke \u2192 IN Bogle (+7.5 EV)",
+      "rationale": "Expected to start (a regular starter based on recent form) (~89 min when playing) \u2014 OUT Mitchell \u2192 IN Gabriel (+15.8 EV); Availability flagged: 100% chance of playing (~87 min when playing) \u2014 OUT Van Hecke \u2192 IN Bogle (+7.0 EV)",
       "swap_rationale": [
         [
           "Expected to start (a regular starter based on recent form) (~89 min when playing)",
-          "35% average clean-sheet chance over the next 6 GWs",
-          "+14.5 EV over Mitchell across the next 6 gameweeks"
+          "38% average clean-sheet chance over the next 6 GWs",
+          "+15.8 EV over Mitchell across the next 6 gameweeks"
         ],
         [
           "Availability flagged: 100% chance of playing (~87 min when playing)",
-          "29% average clean-sheet chance over the next 6 GWs",
-          "+7.5 EV over Van Hecke across the next 6 gameweeks"
+          "30% average clean-sheet chance over the next 6 GWs",
+          "+7.0 EV over Van Hecke across the next 6 gameweeks"
         ]
       ],
       "out": [
@@ -45,8 +45,8 @@
           "p_appearance": 0.75,
           "p_60_plus": 0.6,
           "expected_minutes_if_appears": 87.4,
-          "total_ev": 12.45,
-          "uncertainty": 3.79,
+          "total_ev": 12.22,
+          "uncertainty": 3.72,
           "why": [
             "Availability flagged: Knee injury - 75% chance of playing (~87 min when playing)",
             "20% average clean-sheet chance over the next 6 GWs",
@@ -58,10 +58,10 @@
               "opponent_short": "SUN",
               "is_home": false,
               "fdr": 3,
-              "points": 2.08,
-              "attack_mult": 0.725,
-              "cs_prob": 0.213,
-              "expected_conceded": 1.547,
+              "points": 2.22,
+              "attack_mult": 0.794,
+              "cs_prob": 0.238,
+              "expected_conceded": 1.436,
               "ml_points": 1.43
             },
             {
@@ -69,10 +69,10 @@
               "opponent_short": "ARS",
               "is_home": true,
               "fdr": 4,
-              "points": 1.91,
-              "attack_mult": 0.734,
-              "cs_prob": 0.169,
-              "expected_conceded": 1.727,
+              "points": 1.54,
+              "attack_mult": 0.495,
+              "cs_prob": 0.138,
+              "expected_conceded": 2.23,
               "ml_points": 1.13
             },
             {
@@ -134,8 +134,8 @@
           ],
           "cost_change_event": -1,
           "cost_change_start": -3,
-          "transfers_in_event": 36,
-          "transfers_out_event": 15672,
+          "transfers_in_event": 42,
+          "transfers_out_event": 18142,
           "code": 244723,
           "team_code": 31,
           "clean_sheets": 1,
@@ -150,18 +150,18 @@
           "team_short": "TOT",
           "position": "DEF",
           "now_cost": 53,
-          "selected_by_percent": 23.7,
+          "selected_by_percent": 23.2,
           "status": "d",
           "news": "Illness - 75% chance of playing",
           "expected_minutes_ratio": 0.75,
           "p_appearance": 0.75,
           "p_60_plus": 0.64,
           "expected_minutes_if_appears": 89.6,
-          "total_ev": 16.05,
-          "uncertainty": 4.65,
+          "total_ev": 16.45,
+          "uncertainty": 4.76,
           "why": [
             "Availability flagged: Illness - 75% chance of playing (~90 min when playing)",
-            "21% average clean-sheet chance over the next 6 GWs",
+            "22% average clean-sheet chance over the next 6 GWs",
             "Defensive output: 1.3 tackles + 6.7 blocks/clearances/interceptions + 3.5 recoveries per 90"
           ],
           "fixtures": [
@@ -170,10 +170,10 @@
               "opponent_short": "LIV",
               "is_home": false,
               "fdr": 4,
-              "points": 2.33,
-              "attack_mult": 0.714,
-              "cs_prob": 0.159,
-              "expected_conceded": 1.84,
+              "points": 2.4,
+              "attack_mult": 0.775,
+              "cs_prob": 0.164,
+              "expected_conceded": 1.806,
               "ml_points": 1.8
             },
             {
@@ -181,11 +181,11 @@
               "opponent_short": "BOU",
               "is_home": true,
               "fdr": 3,
-              "points": 2.97,
-              "attack_mult": 1.0,
-              "cs_prob": 0.261,
-              "expected_conceded": 1.364,
-              "ml_points": 2.43
+              "points": 3.3,
+              "attack_mult": 1.097,
+              "cs_prob": 0.337,
+              "expected_conceded": 1.181,
+              "ml_points": 2.44
             },
             {
               "event": 18,
@@ -237,7 +237,7 @@
           "dc90": 7.8213,
           "saves90": 0.0,
           "dc_prob": 0.2816,
-          "ml_ev": 13.01,
+          "ml_ev": 13.02,
           "ml_uncertainty": 2.54,
           "ml_why": [
             "clean-sheet probability",
@@ -246,8 +246,8 @@
           ],
           "cost_change_event": 0,
           "cost_change_start": 3,
-          "transfers_in_event": 11199,
-          "transfers_out_event": 111336,
+          "transfers_in_event": 11400,
+          "transfers_out_event": 157367,
           "code": 469142,
           "team_code": 6,
           "clean_sheets": 6,
@@ -264,18 +264,18 @@
           "team_short": "ARS",
           "position": "DEF",
           "now_cost": 83,
-          "selected_by_percent": 29.5,
+          "selected_by_percent": 29.6,
           "status": "a",
           "news": "",
           "expected_minutes_ratio": 0.92,
           "p_appearance": 0.92,
           "p_60_plus": 0.84,
           "expected_minutes_if_appears": 89.0,
-          "total_ev": 26.93,
-          "uncertainty": 6.01,
+          "total_ev": 27.98,
+          "uncertainty": 6.23,
           "why": [
             "Expected to start (a regular starter based on recent form) (~89 min when playing)",
-            "35% average clean-sheet chance over the next 6 GWs",
+            "38% average clean-sheet chance over the next 6 GWs",
             "Defensive output: 1.1 tackles + 7.3 blocks/clearances/interceptions + 3.1 recoveries per 90"
           ],
           "fixtures": [
@@ -284,22 +284,22 @@
               "opponent_short": "MUN",
               "is_home": true,
               "fdr": 2,
-              "points": 5.21,
-              "attack_mult": 1.516,
-              "cs_prob": 0.486,
-              "expected_conceded": 0.786,
-              "ml_points": 4.37
+              "points": 5.29,
+              "attack_mult": 1.784,
+              "cs_prob": 0.455,
+              "expected_conceded": 0.857,
+              "ml_points": 4.26
             },
             {
               "event": 17,
               "opponent_short": "CRY",
               "is_home": false,
               "fdr": 2,
-              "points": 4.29,
-              "attack_mult": 1.327,
-              "cs_prob": 0.299,
-              "expected_conceded": 1.078,
-              "ml_points": 3.54
+              "points": 5.26,
+              "attack_mult": 1.538,
+              "cs_prob": 0.488,
+              "expected_conceded": 0.718,
+              "ml_points": 4.31
             },
             {
               "event": 18,
@@ -351,7 +351,7 @@
           "dc90": 8.1095,
           "saves90": 0.0,
           "dc_prob": 0.2919,
-          "ml_ev": 22.94,
+          "ml_ev": 23.6,
           "ml_uncertainty": 3.11,
           "ml_why": [
             "price",
@@ -360,8 +360,8 @@
           ],
           "cost_change_event": 1,
           "cost_change_start": 3,
-          "transfers_in_event": 58380,
-          "transfers_out_event": 17315,
+          "transfers_in_event": 69921,
+          "transfers_out_event": 20037,
           "code": 226597,
           "team_code": 3,
           "clean_sheets": 7,
@@ -383,11 +383,11 @@
           "p_appearance": 0.92,
           "p_60_plus": 0.78,
           "expected_minutes_if_appears": 87.2,
-          "total_ev": 23.53,
-          "uncertainty": 6.08,
+          "total_ev": 23.44,
+          "uncertainty": 6.06,
           "why": [
             "Availability flagged: 100% chance of playing (~87 min when playing)",
-            "29% average clean-sheet chance over the next 6 GWs",
+            "30% average clean-sheet chance over the next 6 GWs",
             "Defensive output: 1.5 tackles + 2.1 blocks/clearances/interceptions + 4.6 recoveries per 90"
           ],
           "fixtures": [
@@ -396,22 +396,22 @@
               "opponent_short": "FUL",
               "is_home": true,
               "fdr": 2,
-              "points": 4.61,
-              "attack_mult": 1.168,
-              "cs_prob": 0.424,
-              "expected_conceded": 0.931,
-              "ml_points": 3.32
+              "points": 4.81,
+              "attack_mult": 1.207,
+              "cs_prob": 0.459,
+              "expected_conceded": 0.847,
+              "ml_points": 3.36
             },
             {
               "event": 17,
               "opponent_short": "AVL",
               "is_home": false,
               "fdr": 3,
-              "points": 3.62,
-              "attack_mult": 1.0,
-              "cs_prob": 0.231,
-              "expected_conceded": 1.364,
-              "ml_points": 2.52
+              "points": 3.33,
+              "attack_mult": 0.831,
+              "cs_prob": 0.223,
+              "expected_conceded": 1.5,
+              "ml_points": 2.5
             },
             {
               "event": 18,
@@ -463,7 +463,7 @@
           "dc90": 3.5711,
           "saves90": 0.0,
           "dc_prob": 0.1286,
-          "ml_ev": 17.32,
+          "ml_ev": 17.34,
           "ml_uncertainty": 3.11,
           "ml_why": [
             "expected goals per 90",
@@ -472,8 +472,8 @@
           ],
           "cost_change_event": 0,
           "cost_change_start": 4,
-          "transfers_in_event": 30920,
-          "transfers_out_event": 6663,
+          "transfers_in_event": 36872,
+          "transfers_out_event": 7878,
           "code": 226182,
           "team_code": 2,
           "clean_sheets": 8,
@@ -493,7 +493,7 @@
       "projected_gain": 0.0,
       "free_transfers_after": 2,
       "bank_after": 11,
-      "rationale": "Banking this week: acting now nets +4.9 EV vs +5.8 EV available next week with 2 free transfers pooled (using next week's fixture-adjusted projections).",
+      "rationale": "Banking this week: acting now nets +3.7 EV vs +5.8 EV available next week with 2 free transfers pooled (using next week's fixture-adjusted projections).",
       "swap_rationale": [],
       "out": [],
       "in": []
@@ -533,18 +533,18 @@
           "team_short": "ARS",
           "position": "DEF",
           "now_cost": 46,
-          "selected_by_percent": 18.9,
+          "selected_by_percent": 18.7,
           "status": "a",
           "news": "",
           "expected_minutes_ratio": 0.92,
           "p_appearance": 0.92,
           "p_60_plus": 0.63,
           "expected_minutes_if_appears": 88.9,
-          "total_ev": 17.07,
-          "uncertainty": 5.34,
+          "total_ev": 17.76,
+          "uncertainty": 5.53,
           "why": [
             "Availability flagged: 100% chance of playing (~89 min when playing)",
-            "35% average clean-sheet chance over the next 6 GWs",
+            "38% average clean-sheet chance over the next 6 GWs",
             "Defensive output: 1.9 tackles + 6.1 blocks/clearances/interceptions + 4.0 recoveries per 90"
           ],
           "fixtures": [
@@ -553,22 +553,22 @@
               "opponent_short": "MUN",
               "is_home": true,
               "fdr": 2,
-              "points": 3.36,
-              "attack_mult": 1.516,
-              "cs_prob": 0.486,
-              "expected_conceded": 0.786,
-              "ml_points": 3.68
+              "points": 3.34,
+              "attack_mult": 1.784,
+              "cs_prob": 0.455,
+              "expected_conceded": 0.857,
+              "ml_points": 3.58
             },
             {
               "event": 17,
               "opponent_short": "CRY",
               "is_home": false,
               "fdr": 2,
-              "points": 2.69,
-              "attack_mult": 1.327,
-              "cs_prob": 0.299,
-              "expected_conceded": 1.078,
-              "ml_points": 3.37
+              "points": 3.4,
+              "attack_mult": 1.538,
+              "cs_prob": 0.488,
+              "expected_conceded": 0.718,
+              "ml_points": 3.71
             },
             {
               "event": 18,
@@ -620,7 +620,7 @@
           "dc90": 7.4952,
           "saves90": 0.0,
           "dc_prob": 0.2698,
-          "ml_ev": 20.14,
+          "ml_ev": 20.38,
           "ml_uncertainty": 3.11,
           "ml_why": [
             "price",
@@ -629,8 +629,8 @@
           ],
           "cost_change_event": -1,
           "cost_change_start": 1,
-          "transfers_in_event": 5631,
-          "transfers_out_event": 187650,
+          "transfers_in_event": 6846,
+          "transfers_out_event": 209999,
           "code": 199798,
           "team_code": 3,
           "clean_sheets": 5,
@@ -645,15 +645,15 @@
           "team_short": "LIV",
           "position": "MID",
           "now_cost": 81,
-          "selected_by_percent": 36.4,
+          "selected_by_percent": 36.5,
           "status": "a",
           "news": "",
           "expected_minutes_ratio": 0.92,
           "p_appearance": 0.92,
           "p_60_plus": 0.83,
           "expected_minutes_if_appears": 87.9,
-          "total_ev": 29.65,
-          "uncertainty": 6.76,
+          "total_ev": 29.72,
+          "uncertainty": 6.78,
           "why": [
             "Availability flagged: 100% chance of playing (~88 min when playing)",
             "Underlying output: 0.49 combined xG+xA per 90 minutes",
@@ -665,21 +665,21 @@
               "opponent_short": "TOT",
               "is_home": true,
               "fdr": 3,
-              "points": 5.15,
-              "attack_mult": 1.269,
-              "cs_prob": 0.385,
-              "expected_conceded": 1.035,
-              "ml_points": 5.22
+              "points": 5.08,
+              "attack_mult": 1.246,
+              "cs_prob": 0.355,
+              "expected_conceded": 1.124,
+              "ml_points": 4.96
             },
             {
               "event": 17,
               "opponent_short": "HUL",
               "is_home": false,
               "fdr": 1,
-              "points": 5.24,
-              "attack_mult": 1.292,
-              "cs_prob": 0.442,
-              "expected_conceded": 0.612,
+              "points": 5.38,
+              "attack_mult": 1.384,
+              "cs_prob": 0.411,
+              "expected_conceded": 0.889,
               "ml_points": 7.07
             },
             {
@@ -732,7 +732,7 @@
           "dc90": 7.6125,
           "saves90": 0.0,
           "dc_prob": 0.1903,
-          "ml_ev": 32.36,
+          "ml_ev": 32.1,
           "ml_uncertainty": 3.11,
           "ml_why": [
             "price",
@@ -741,8 +741,8 @@
           ],
           "cost_change_event": 1,
           "cost_change_start": 6,
-          "transfers_in_event": 89451,
-          "transfers_out_event": 41315,
+          "transfers_in_event": 102874,
+          "transfers_out_event": 48669,
           "code": 494595,
           "team_code": 14,
           "clean_sheets": 6,
@@ -759,15 +759,15 @@
           "team_short": "BOU",
           "position": "DEF",
           "now_cost": 52,
-          "selected_by_percent": 6.4,
+          "selected_by_percent": 6.5,
           "status": "a",
           "news": "",
           "expected_minutes_ratio": 0.92,
           "p_appearance": 0.92,
           "p_60_plus": 0.8,
           "expected_minutes_if_appears": 75.0,
-          "total_ev": 23.2,
-          "uncertainty": 5.73,
+          "total_ev": 23.14,
+          "uncertainty": 5.72,
           "why": [
             "Expected to start (a regular starter based on recent form) (~75 min when playing)",
             "28% average clean-sheet chance over the next 6 GWs",
@@ -779,10 +779,10 @@
               "opponent_short": "COV",
               "is_home": true,
               "fdr": 1,
-              "points": 4.79,
-              "attack_mult": 1.676,
-              "cs_prob": 0.417,
-              "expected_conceded": 0.948,
+              "points": 5.05,
+              "attack_mult": 1.756,
+              "cs_prob": 0.463,
+              "expected_conceded": 0.837,
               "ml_points": 3.55
             },
             {
@@ -790,11 +790,11 @@
               "opponent_short": "TOT",
               "is_home": false,
               "fdr": 3,
-              "points": 3.54,
-              "attack_mult": 1.0,
-              "cs_prob": 0.231,
-              "expected_conceded": 1.364,
-              "ml_points": 2.04
+              "points": 3.22,
+              "attack_mult": 0.814,
+              "cs_prob": 0.204,
+              "expected_conceded": 1.591,
+              "ml_points": 2.08
             },
             {
               "event": 18,
@@ -846,7 +846,7 @@
           "dc90": 9.8824,
           "saves90": 0.0,
           "dc_prob": 0.3558,
-          "ml_ev": 15.12,
+          "ml_ev": 15.16,
           "ml_uncertainty": 3.11,
           "ml_why": [
             "chance of a long appearance",
@@ -855,8 +855,8 @@
           ],
           "cost_change_event": 0,
           "cost_change_start": 2,
-          "transfers_in_event": 23006,
-          "transfers_out_event": 4591,
+          "transfers_in_event": 29023,
+          "transfers_out_event": 5519,
           "code": 483067,
           "team_code": 91,
           "clean_sheets": 5,
@@ -871,15 +871,15 @@
           "team_short": "NFO",
           "position": "MID",
           "now_cost": 80,
-          "selected_by_percent": 16.2,
+          "selected_by_percent": 16.1,
           "status": "a",
           "news": "",
           "expected_minutes_ratio": 0.92,
           "p_appearance": 0.92,
           "p_60_plus": 0.79,
           "expected_minutes_if_appears": 86.9,
-          "total_ev": 31.93,
-          "uncertainty": 7.56,
+          "total_ev": 31.28,
+          "uncertainty": 7.42,
           "why": [
             "Availability flagged: 100% chance of playing (~87 min when playing)",
             "Underlying output: 0.65 combined xG+xA per 90 minutes",
@@ -891,10 +891,10 @@
               "opponent_short": "EVE",
               "is_home": true,
               "fdr": 3,
-              "points": 5.52,
-              "attack_mult": 1.091,
-              "cs_prob": 0.382,
-              "expected_conceded": 1.044,
+              "points": 5.43,
+              "attack_mult": 1.056,
+              "cs_prob": 0.378,
+              "expected_conceded": 1.057,
               "ml_points": 6.03
             },
             {
@@ -902,11 +902,11 @@
               "opponent_short": "MUN",
               "is_home": false,
               "fdr": 3,
-              "points": 5.18,
-              "attack_mult": 1.0,
-              "cs_prob": 0.245,
-              "expected_conceded": 1.192,
-              "ml_points": 4.75
+              "points": 4.62,
+              "attack_mult": 0.8,
+              "cs_prob": 0.204,
+              "expected_conceded": 1.591,
+              "ml_points": 4.72
             },
             {
               "event": 18,
@@ -958,7 +958,7 @@
           "dc90": 5.2438,
           "saves90": 0.0,
           "dc_prob": 0.1311,
-          "ml_ev": 32.87,
+          "ml_ev": 32.84,
           "ml_uncertainty": 3.11,
           "ml_why": [
             "price",
@@ -967,8 +967,8 @@
           ],
           "cost_change_event": 0,
           "cost_change_start": 0,
-          "transfers_in_event": 22195,
-          "transfers_out_event": 40420,
+          "transfers_in_event": 25543,
+          "transfers_out_event": 47352,
           "code": 222531,
           "team_code": 17,
           "clean_sheets": 2,
@@ -1012,7 +1012,7 @@
       "swap_rationale": [
         [
           "Availability flagged: 100% chance of playing (~86 min when playing)",
-          "23% average clean-sheet chance over the next 6 GWs",
+          "22% average clean-sheet chance over the next 6 GWs",
           "+2.1 EV over Bogle across the next 6 gameweeks"
         ],
         [
@@ -1035,11 +1035,11 @@
           "p_appearance": 0.92,
           "p_60_plus": 0.78,
           "expected_minutes_if_appears": 87.2,
-          "total_ev": 23.53,
-          "uncertainty": 6.08,
+          "total_ev": 23.44,
+          "uncertainty": 6.06,
           "why": [
             "Availability flagged: 100% chance of playing (~87 min when playing)",
-            "29% average clean-sheet chance over the next 6 GWs",
+            "30% average clean-sheet chance over the next 6 GWs",
             "Defensive output: 1.5 tackles + 2.1 blocks/clearances/interceptions + 4.6 recoveries per 90"
           ],
           "fixtures": [
@@ -1048,22 +1048,22 @@
               "opponent_short": "FUL",
               "is_home": true,
               "fdr": 2,
-              "points": 4.61,
-              "attack_mult": 1.168,
-              "cs_prob": 0.424,
-              "expected_conceded": 0.931,
-              "ml_points": 3.32
+              "points": 4.81,
+              "attack_mult": 1.207,
+              "cs_prob": 0.459,
+              "expected_conceded": 0.847,
+              "ml_points": 3.36
             },
             {
               "event": 17,
               "opponent_short": "AVL",
               "is_home": false,
               "fdr": 3,
-              "points": 3.62,
-              "attack_mult": 1.0,
-              "cs_prob": 0.231,
-              "expected_conceded": 1.364,
-              "ml_points": 2.52
+              "points": 3.33,
+              "attack_mult": 0.831,
+              "cs_prob": 0.223,
+              "expected_conceded": 1.5,
+              "ml_points": 2.5
             },
             {
               "event": 18,
@@ -1115,7 +1115,7 @@
           "dc90": 3.5711,
           "saves90": 0.0,
           "dc_prob": 0.1286,
-          "ml_ev": 17.32,
+          "ml_ev": 17.34,
           "ml_uncertainty": 3.11,
           "ml_why": [
             "expected goals per 90",
@@ -1124,8 +1124,8 @@
           ],
           "cost_change_event": 0,
           "cost_change_start": 4,
-          "transfers_in_event": 30920,
-          "transfers_out_event": 6663,
+          "transfers_in_event": 36872,
+          "transfers_out_event": 7878,
           "code": 226182,
           "team_code": 2,
           "clean_sheets": 8,
@@ -1140,19 +1140,19 @@
           "team_short": "BHA",
           "position": "GKP",
           "now_cost": 49,
-          "selected_by_percent": 27.6,
+          "selected_by_percent": 27.7,
           "status": "a",
           "news": "",
           "expected_minutes_ratio": 0.92,
           "p_appearance": 0.92,
           "p_60_plus": 0.85,
           "expected_minutes_if_appears": 90.0,
-          "total_ev": 19.26,
-          "uncertainty": 4.53,
+          "total_ev": 19.66,
+          "uncertainty": 4.61,
           "why": [
             "Expected to start (a regular starter based on recent form) (~90 min when playing)",
             "2.6 saves per 90 minutes",
-            "29% average clean-sheet chance over the next 6 GWs"
+            "30% average clean-sheet chance over the next 6 GWs"
           ],
           "fixtures": [
             {
@@ -1160,21 +1160,21 @@
               "opponent_short": "IPS",
               "is_home": true,
               "fdr": 2,
-              "points": 3.92,
-              "attack_mult": 1.74,
-              "cs_prob": 0.436,
-              "expected_conceded": 0.901,
-              "ml_points": 3.22
+              "points": 4.24,
+              "attack_mult": 1.81,
+              "cs_prob": 0.506,
+              "expected_conceded": 0.741,
+              "ml_points": 3.37
             },
             {
               "event": 17,
               "opponent_short": "FUL",
               "is_home": false,
               "fdr": 2,
-              "points": 3.35,
-              "attack_mult": 1.1,
-              "cs_prob": 0.308,
-              "expected_conceded": 1.153,
+              "points": 3.43,
+              "attack_mult": 1.124,
+              "cs_prob": 0.327,
+              "expected_conceded": 1.117,
               "ml_points": 3.1
             },
             {
@@ -1227,7 +1227,7 @@
           "dc90": 0.0,
           "saves90": 2.5935,
           "dc_prob": 0.0,
-          "ml_ev": 17.4,
+          "ml_ev": 17.55,
           "ml_uncertainty": 3.11,
           "ml_why": [
             "price",
@@ -1236,8 +1236,8 @@
           ],
           "cost_change_event": 0,
           "cost_change_start": 4,
-          "transfers_in_event": 46583,
-          "transfers_out_event": 10248,
+          "transfers_in_event": 53971,
+          "transfers_out_event": 12649,
           "code": 489639,
           "team_code": 36,
           "clean_sheets": 9,
@@ -1261,11 +1261,11 @@
           "p_appearance": 0.92,
           "p_60_plus": 0.84,
           "expected_minutes_if_appears": 85.7,
-          "total_ev": 20.82,
-          "uncertainty": 4.88,
+          "total_ev": 19.99,
+          "uncertainty": 4.71,
           "why": [
             "Availability flagged: 100% chance of playing (~86 min when playing)",
-            "23% average clean-sheet chance over the next 6 GWs",
+            "22% average clean-sheet chance over the next 6 GWs",
             "Defensive output: 1.1 tackles + 4.7 blocks/clearances/interceptions + 2.7 recoveries per 90"
           ],
           "fixtures": [
@@ -1274,10 +1274,10 @@
               "opponent_short": "BHA",
               "is_home": false,
               "fdr": 4,
-              "points": 2.24,
-              "attack_mult": 0.621,
-              "cs_prob": 0.08,
-              "expected_conceded": 2.522,
+              "points": 2.07,
+              "attack_mult": 0.511,
+              "cs_prob": 0.073,
+              "expected_conceded": 2.624,
               "ml_points": 1.75
             },
             {
@@ -1285,11 +1285,11 @@
               "opponent_short": "BRE",
               "is_home": true,
               "fdr": 3,
-              "points": 3.72,
-              "attack_mult": 1.0,
-              "cs_prob": 0.261,
-              "expected_conceded": 1.364,
-              "ml_points": 2.31
+              "points": 3.06,
+              "attack_mult": 0.756,
+              "cs_prob": 0.192,
+              "expected_conceded": 1.822,
+              "ml_points": 2.11
             },
             {
               "event": 18,
@@ -1341,7 +1341,7 @@
           "dc90": 5.6699,
           "saves90": 0.0,
           "dc_prob": 0.2041,
-          "ml_ev": 14.04,
+          "ml_ev": 13.84,
           "ml_uncertainty": 3.11,
           "ml_why": [
             "price",
@@ -1350,8 +1350,8 @@
           ],
           "cost_change_event": 0,
           "cost_change_start": 0,
-          "transfers_in_event": 1115,
-          "transfers_out_event": 12188,
+          "transfers_in_event": 1278,
+          "transfers_out_event": 14335,
           "code": 455084,
           "team_code": 40,
           "clean_sheets": 0,
@@ -1373,12 +1373,12 @@
           "p_appearance": 0.92,
           "p_60_plus": 0.85,
           "expected_minutes_if_appears": 90.0,
-          "total_ev": 17.81,
-          "uncertainty": 4.21,
+          "total_ev": 18.31,
+          "uncertainty": 4.31,
           "why": [
             "Expected to start (a regular starter based on recent form) (~90 min when playing)",
             "2.8 saves per 90 minutes",
-            "26% average clean-sheet chance over the next 6 GWs"
+            "28% average clean-sheet chance over the next 6 GWs"
           ],
           "fixtures": [
             {
@@ -1386,10 +1386,10 @@
               "opponent_short": "NFO",
               "is_home": false,
               "fdr": 3,
-              "points": 2.7,
-              "attack_mult": 0.72,
-              "cs_prob": 0.206,
-              "expected_conceded": 1.582,
+              "points": 2.76,
+              "attack_mult": 0.729,
+              "cs_prob": 0.216,
+              "expected_conceded": 1.531,
               "ml_points": 3.2
             },
             {
@@ -1397,11 +1397,11 @@
               "opponent_short": "SUN",
               "is_home": true,
               "fdr": 2,
-              "points": 3.36,
-              "attack_mult": 1.1,
-              "cs_prob": 0.338,
-              "expected_conceded": 1.153,
-              "ml_points": 3.5
+              "points": 3.8,
+              "attack_mult": 1.123,
+              "cs_prob": 0.433,
+              "expected_conceded": 0.908,
+              "ml_points": 3.7
             },
             {
               "event": 18,
@@ -1453,17 +1453,17 @@
           "dc90": 0.0,
           "saves90": 2.8371,
           "dc_prob": 0.0,
-          "ml_ev": 19.78,
+          "ml_ev": 19.98,
           "ml_uncertainty": 3.11,
           "ml_why": [
+            "clean-sheet probability",
             "fixture difficulty",
-            "goalkeeper position",
-            "clean-sheet probability"
+            "goalkeeper position"
           ],
           "cost_change_event": 0,
           "cost_change_start": 0,
-          "transfers_in_event": 2218,
-          "transfers_out_event": 10961,
+          "transfers_in_event": 2615,
+          "transfers_out_event": 13112,
           "code": 111234,
           "team_code": 11,
           "clean_sheets": 4,
