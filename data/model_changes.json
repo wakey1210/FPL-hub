@@ -1,20 +1,33 @@
 {
-  "generated_at": "2026-12-17T12:35:01.014003+00:00",
+  "generated_at": "2026-12-17T19:34:10.430074+00:00",
   "has_previous": true,
-  "risers": [],
-  "fallers": [
+  "risers": [
     {
-      "id": 549,
-      "web_name": "Talbi",
-      "team_short": "SUN",
-      "position": "MID",
-      "now_cost": 52,
-      "prev_ev": 6.02,
-      "current_ev": 0.0,
-      "ev_delta": -6.02,
+      "id": 165,
+      "web_name": "Jo\u00e3o Pedro",
+      "team_short": "CHE",
+      "position": "FWD",
+      "now_cost": 75,
+      "prev_ev": 0.0,
+      "current_ev": 16.99,
+      "ev_delta": 16.99,
       "why": [
-        "Availability flagged: Hamstring injury - Expected back 16 Jan",
-        "Underlying output: 0.19 combined xG+xA per 90 minutes"
+        "Availability flagged: Thigh injury - 75% chance of playing (~88 min when playing)",
+        "Underlying output: 0.59 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 635,
+      "web_name": "Larsson",
+      "team_short": "FUL",
+      "position": "MID",
+      "now_cost": 50,
+      "prev_ev": 0.0,
+      "current_ev": 4.05,
+      "ev_delta": 4.05,
+      "why": [
+        "Availability flagged: Muscular injury - 75% chance of playing (~75 min when playing)",
+        "Underlying output: 0.17 combined xG+xA per 90 minutes"
       ]
     },
     {
@@ -23,12 +36,98 @@
       "team_short": "SUN",
       "position": "FWD",
       "now_cost": 53,
-      "prev_ev": 13.93,
-      "current_ev": 10.71,
-      "ev_delta": -3.22,
+      "prev_ev": 10.71,
+      "current_ev": 13.93,
+      "ev_delta": 3.22,
       "why": [
-        "Availability flagged: Hamstring injury - 50% chance of playing (~95 min when playing)",
+        "Availability flagged: Hamstring injury - 75% chance of playing (~95 min when playing)",
         "Capped upside: 0.51 xGI/90 is strong, but rarely reaching 60' limits defensive/clean-sheet/bonus points"
+      ]
+    },
+    {
+      "id": 262,
+      "web_name": "Smith Rowe",
+      "team_short": "FUL",
+      "position": "MID",
+      "now_cost": 52,
+      "prev_ev": 0.0,
+      "current_ev": 2.21,
+      "ev_delta": 2.21,
+      "why": [
+        "Availability flagged: Hip injury - 75% chance of playing (~84 min when playing)",
+        "Underlying output: 0.27 combined xG+xA per 90 minutes"
+      ]
+    }
+  ],
+  "fallers": [
+    {
+      "id": 295,
+      "web_name": "McBurnie",
+      "team_short": "HUL",
+      "position": "FWD",
+      "now_cost": 56,
+      "prev_ev": 16.94,
+      "current_ev": 0.0,
+      "ev_delta": -16.94,
+      "why": [
+        "Availability flagged: Thigh injury - Unknown return date",
+        "Underlying output: 0.47 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 170,
+      "web_name": "Emegha",
+      "team_short": "CHE",
+      "position": "FWD",
+      "now_cost": 49,
+      "prev_ev": 7.16,
+      "current_ev": 0.0,
+      "ev_delta": -7.16,
+      "why": [
+        "Availability flagged: Hamstring injury - Unknown return date",
+        "Underlying output: 0.51 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 346,
+      "web_name": "Calvert-Lewin",
+      "team_short": "LEE",
+      "position": "FWD",
+      "now_cost": 64,
+      "prev_ev": 27.0,
+      "current_ev": 22.01,
+      "ev_delta": -4.99,
+      "why": [
+        "Availability flagged: Knock - 75% chance of playing (~88 min when playing)",
+        "Underlying output: 0.64 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 332,
+      "web_name": "Justin",
+      "team_short": "LEE",
+      "position": "DEF",
+      "now_cost": 46,
+      "prev_ev": 20.48,
+      "current_ev": 16.69,
+      "ev_delta": -3.79,
+      "why": [
+        "Availability flagged: Knock - 75% chance of playing (~88 min when playing)",
+        "30% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 331,
+      "web_name": "Gudmundsson",
+      "team_short": "LEE",
+      "position": "DEF",
+      "now_cost": 45,
+      "prev_ev": 15.11,
+      "current_ev": 12.32,
+      "ev_delta": -2.79,
+      "why": [
+        "Availability flagged: Knock - 75% chance of playing (~85 min when playing)",
+        "30% average clean-sheet chance over the next 6 GWs"
       ]
     }
   ]
