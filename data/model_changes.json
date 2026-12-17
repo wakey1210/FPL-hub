@@ -1,6 +1,35 @@
 {
-  "generated_at": "2026-12-17T04:59:49.267276+00:00",
+  "generated_at": "2026-12-17T12:35:01.014003+00:00",
   "has_previous": true,
   "risers": [],
-  "fallers": []
+  "fallers": [
+    {
+      "id": 549,
+      "web_name": "Talbi",
+      "team_short": "SUN",
+      "position": "MID",
+      "now_cost": 52,
+      "prev_ev": 6.02,
+      "current_ev": 0.0,
+      "ev_delta": -6.02,
+      "why": [
+        "Availability flagged: Hamstring injury - Expected back 16 Jan",
+        "Underlying output: 0.19 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 553,
+      "web_name": "Isidor",
+      "team_short": "SUN",
+      "position": "FWD",
+      "now_cost": 53,
+      "prev_ev": 13.93,
+      "current_ev": 10.71,
+      "ev_delta": -3.22,
+      "why": [
+        "Availability flagged: Hamstring injury - 50% chance of playing (~95 min when playing)",
+        "Capped upside: 0.51 xGI/90 is strong, but rarely reaching 60' limits defensive/clean-sheet/bonus points"
+      ]
+    }
+  ]
 }
