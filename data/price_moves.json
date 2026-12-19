@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T15:26:15.362995+00:00",
+  "generated_at": "2026-12-19T16:39:49.970386+00:00",
   "risers_today": [
     {
       "id": 79,
@@ -9,8 +9,8 @@
       "now_cost": 68,
       "cost_change_today": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 2008,
-      "transfers_out_event": 3428
+      "transfers_in_event": 2614,
+      "transfers_out_event": 8046
     },
     {
       "id": 106,
@@ -20,8 +20,8 @@
       "now_cost": 78,
       "cost_change_today": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 3884,
-      "transfers_out_event": 241
+      "transfers_in_event": 5797,
+      "transfers_out_event": 350
     },
     {
       "id": 124,
@@ -31,8 +31,8 @@
       "now_cost": 64,
       "cost_change_today": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 1567,
-      "transfers_out_event": 1049
+      "transfers_in_event": 2253,
+      "transfers_out_event": 1548
     },
     {
       "id": 504,
@@ -42,8 +42,8 @@
       "now_cost": 56,
       "cost_change_today": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 2102,
-      "transfers_out_event": 364
+      "transfers_in_event": 2968,
+      "transfers_out_event": 586
     }
   ],
   "fallers_today": [
@@ -55,8 +55,8 @@
       "now_cost": 62,
       "cost_change_today": -1,
       "cost_change_event": 0,
-      "transfers_in_event": 898,
-      "transfers_out_event": 1698
+      "transfers_in_event": 1237,
+      "transfers_out_event": 2250
     },
     {
       "id": 268,
@@ -67,7 +67,7 @@
       "cost_change_today": -1,
       "cost_change_event": 0,
       "transfers_in_event": 2,
-      "transfers_out_event": 496
+      "transfers_out_event": 717
     },
     {
       "id": 336,
@@ -77,8 +77,8 @@
       "now_cost": 56,
       "cost_change_today": -1,
       "cost_change_event": 0,
-      "transfers_in_event": 2,
-      "transfers_out_event": 1086
+      "transfers_in_event": 4,
+      "transfers_out_event": 1493
     },
     {
       "id": 356,
@@ -88,8 +88,8 @@
       "now_cost": 64,
       "cost_change_today": -1,
       "cost_change_event": 0,
-      "transfers_in_event": 14,
-      "transfers_out_event": 3925
+      "transfers_in_event": 21,
+      "transfers_out_event": 5571
     },
     {
       "id": 395,
@@ -99,8 +99,8 @@
       "now_cost": 42,
       "cost_change_today": -1,
       "cost_change_event": 0,
-      "transfers_in_event": 6,
-      "transfers_out_event": 11
+      "transfers_in_event": 9,
+      "transfers_out_event": 15
     },
     {
       "id": 417,
@@ -110,8 +110,8 @@
       "now_cost": 46,
       "cost_change_today": -1,
       "cost_change_event": 0,
-      "transfers_in_event": 33,
-      "transfers_out_event": 64
+      "transfers_in_event": 45,
+      "transfers_out_event": 85
     },
     {
       "id": 112,
@@ -121,19 +121,30 @@
       "now_cost": 52,
       "cost_change_today": -1,
       "cost_change_event": 0,
-      "transfers_in_event": 431,
-      "transfers_out_event": 2777
+      "transfers_in_event": 608,
+      "transfers_out_event": 4280
     }
   ],
   "watchlist": [
+    {
+      "id": 95,
+      "web_name": "O.Dango",
+      "team_short": "BRE",
+      "position": "MID",
+      "bucket": "rising",
+      "transfers_in_event": 8370,
+      "transfers_out_event": 184,
+      "cost_change_event": 0,
+      "now_cost": 63
+    },
     {
       "id": 634,
       "web_name": "Fernandez-Pardo",
       "team_short": "NEW",
       "position": "FWD",
       "bucket": "rising",
-      "transfers_in_event": 1622,
-      "transfers_out_event": 79,
+      "transfers_in_event": 2283,
+      "transfers_out_event": 95,
       "cost_change_event": 0,
       "now_cost": 58
     },
@@ -143,8 +154,8 @@
       "team_short": "BRE",
       "position": "GKP",
       "bucket": "rising",
-      "transfers_in_event": 282,
-      "transfers_out_event": 10,
+      "transfers_in_event": 382,
+      "transfers_out_event": 15,
       "cost_change_event": 0,
       "now_cost": 44
     },
@@ -154,10 +165,32 @@
       "team_short": "NEW",
       "position": "MID",
       "bucket": "rising",
-      "transfers_in_event": 35,
-      "transfers_out_event": 5,
+      "transfers_in_event": 51,
+      "transfers_out_event": 7,
       "cost_change_event": 0,
       "now_cost": 54
+    },
+    {
+      "id": 632,
+      "web_name": "Ansah",
+      "team_short": "HUL",
+      "position": "FWD",
+      "bucket": "rising",
+      "transfers_in_event": 34,
+      "transfers_out_event": 6,
+      "cost_change_event": 0,
+      "now_cost": 49
+    },
+    {
+      "id": 644,
+      "web_name": "Timber",
+      "team_short": "CRY",
+      "position": "MID",
+      "bucket": "falling",
+      "transfers_in_event": 0,
+      "transfers_out_event": 25,
+      "cost_change_event": 0,
+      "now_cost": 49
     }
   ]
 }
