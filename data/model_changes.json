@@ -1,34 +1,287 @@
 {
-  "generated_at": "2026-12-27T12:48:48.754812+00:00",
+  "generated_at": "2026-12-27T16:52:48.108887+00:00",
   "has_previous": true,
-  "risers": [],
+  "risers": [
+    {
+      "id": 149,
+      "web_name": "Colwill",
+      "team_short": "CHE",
+      "position": "DEF",
+      "now_cost": 48,
+      "prev_ev": 0.0,
+      "current_ev": 18.26,
+      "ev_delta": 18.26,
+      "why": [
+        "Availability flagged: 100% chance of playing (~90 min when playing)",
+        "28% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 165,
+      "web_name": "Jo\u00e3o Pedro",
+      "team_short": "CHE",
+      "position": "FWD",
+      "now_cost": 76,
+      "prev_ev": 8.66,
+      "current_ev": 18.88,
+      "ev_delta": 10.22,
+      "why": [
+        "Availability flagged: Unspecified injury - 75% chance of playing (~88 min when playing)",
+        "Underlying output: 0.68 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 183,
+      "web_name": "Rudoni",
+      "team_short": "COV",
+      "position": "MID",
+      "now_cost": 50,
+      "prev_ev": 20.66,
+      "current_ev": 24.97,
+      "ev_delta": 4.31,
+      "why": [
+        "Availability flagged: 100% chance of playing (~75 min when playing)",
+        "Underlying output: 0.46 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 151,
+      "web_name": "Acheampong",
+      "team_short": "CHE",
+      "position": "DEF",
+      "now_cost": 45,
+      "prev_ev": 12.04,
+      "current_ev": 13.44,
+      "ev_delta": 1.4,
+      "why": [
+        "Availability flagged: 100% chance of playing (~82 min when playing)",
+        "28% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 581,
+      "web_name": "Diomande",
+      "team_short": "NFO",
+      "position": "DEF",
+      "now_cost": 53,
+      "prev_ev": 9.56,
+      "current_ev": 10.46,
+      "ev_delta": 0.9,
+      "why": [
+        "Expected to start (a rotation risk based on recent form) (~75 min when playing)",
+        "25% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 201,
+      "web_name": "Mu\u00f1oz",
+      "team_short": "NFO",
+      "position": "DEF",
+      "now_cost": 52,
+      "prev_ev": 17.83,
+      "current_ev": 18.64,
+      "ev_delta": 0.81,
+      "why": [
+        "Expected to start (a regular starter based on recent form) (~85 min when playing)",
+        "25% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 474,
+      "web_name": "Jair Cunha",
+      "team_short": "NFO",
+      "position": "DEF",
+      "now_cost": 44,
+      "prev_ev": 14.64,
+      "current_ev": 15.45,
+      "ev_delta": 0.81,
+      "why": [
+        "Availability flagged: 100% chance of playing (~86 min when playing)",
+        "25% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 422,
+      "web_name": "Mazraoui",
+      "team_short": "MUN",
+      "position": "DEF",
+      "now_cost": 43,
+      "prev_ev": 4.36,
+      "current_ev": 5.14,
+      "ev_delta": 0.78,
+      "why": [
+        "Availability flagged: 100% chance of playing (~85 min when playing)",
+        "27% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 472,
+      "web_name": "Murillo",
+      "team_short": "NFO",
+      "position": "DEF",
+      "now_cost": 55,
+      "prev_ev": 19.28,
+      "current_ev": 20.06,
+      "ev_delta": 0.78,
+      "why": [
+        "Availability flagged: 100% chance of playing (~87 min when playing)",
+        "25% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 182,
+      "web_name": "Amenda",
+      "team_short": "COV",
+      "position": "DEF",
+      "now_cost": 38,
+      "prev_ev": 3.97,
+      "current_ev": 4.74,
+      "ev_delta": 0.77,
+      "why": [
+        "Availability flagged: 100% chance of playing (~75 min when playing)",
+        "21% average clean-sheet chance over the next 6 GWs"
+      ]
+    }
+  ],
   "fallers": [
     {
-      "id": 445,
-      "web_name": "Thiaw",
-      "team_short": "NEW",
-      "position": "DEF",
-      "now_cost": 49,
-      "prev_ev": 15.63,
-      "current_ev": 12.74,
-      "ev_delta": -2.89,
+      "id": 575,
+      "web_name": "Yirenkyi",
+      "team_short": "COV",
+      "position": "MID",
+      "now_cost": 46,
+      "prev_ev": 8.91,
+      "current_ev": 0.0,
+      "ev_delta": -8.91,
       "why": [
-        "Availability flagged: Head injury - 75% chance of playing (~90 min when playing)",
+        "Availability flagged: Suspended until 2 Jan",
+        "Underlying output: 0.03 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 176,
+      "web_name": "Dasilva",
+      "team_short": "COV",
+      "position": "DEF",
+      "now_cost": 40,
+      "prev_ev": 10.94,
+      "current_ev": 9.55,
+      "ev_delta": -1.39,
+      "why": [
+        "Expected to start (a rotation risk based on recent form) (~75 min when playing)",
         "21% average clean-sheet chance over the next 6 GWs"
       ]
     },
     {
-      "id": 416,
-      "web_name": "De Ligt",
-      "team_short": "MUN",
-      "position": "DEF",
-      "now_cost": 49,
-      "prev_ev": 3.83,
-      "current_ev": 3.21,
-      "ev_delta": -0.62,
+      "id": 161,
+      "web_name": "Lavia",
+      "team_short": "CHE",
+      "position": "MID",
+      "now_cost": 50,
+      "prev_ev": 13.36,
+      "current_ev": 12.94,
+      "ev_delta": -0.42,
       "why": [
-        "Availability flagged: Unspecified injury - 25% chance of playing (~87 min when playing)",
-        "27% average clean-sheet chance over the next 6 GWs"
+        "Expected to start (a rotation risk based on recent form) (~72 min when playing)",
+        "Underlying output: 0.11 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 145,
+      "web_name": "Fofana",
+      "team_short": "CHE",
+      "position": "DEF",
+      "now_cost": 50,
+      "prev_ev": 10.3,
+      "current_ev": 9.89,
+      "ev_delta": -0.41,
+      "why": [
+        "Availability flagged: 100% chance of playing (~85 min when playing)",
+        "28% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 184,
+      "web_name": "Grimes",
+      "team_short": "COV",
+      "position": "MID",
+      "now_cost": 47,
+      "prev_ev": 9.9,
+      "current_ev": 9.62,
+      "ev_delta": -0.28,
+      "why": [
+        "Expected to start (a rotation risk based on recent form) (~75 min when playing)",
+        "Underlying output: 0.04 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 154,
+      "web_name": "Palmer",
+      "team_short": "CHE",
+      "position": "MID",
+      "now_cost": 95,
+      "prev_ev": 30.58,
+      "current_ev": 30.35,
+      "ev_delta": -0.23,
+      "why": [
+        "Availability flagged: 100% chance of playing (~86 min when playing)",
+        "Underlying output: 0.51 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 194,
+      "web_name": "Thomas-Asante",
+      "team_short": "COV",
+      "position": "FWD",
+      "now_cost": 50,
+      "prev_ev": 12.05,
+      "current_ev": 11.85,
+      "ev_delta": -0.2,
+      "why": [
+        "Expected to start (a rotation risk based on recent form) (~75 min when playing)",
+        "Underlying output: 0.31 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 152,
+      "web_name": "Palestra",
+      "team_short": "CHE",
+      "position": "DEF",
+      "now_cost": 52,
+      "prev_ev": 4.13,
+      "current_ev": 3.97,
+      "ev_delta": -0.16,
+      "why": [
+        "Availability flagged: 100% chance of playing (~75 min when playing)",
+        "28% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 104,
+      "web_name": "Onyeka",
+      "team_short": "COV",
+      "position": "MID",
+      "now_cost": 47,
+      "prev_ev": 5.53,
+      "current_ev": 5.4,
+      "ev_delta": -0.13,
+      "why": [
+        "Availability flagged: 100% chance of playing (~95 min when playing)",
+        "Underlying output: 0.15 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 136,
+      "web_name": "Welbeck",
+      "team_short": "CHE",
+      "position": "FWD",
+      "now_cost": 57,
+      "prev_ev": 6.29,
+      "current_ev": 6.17,
+      "ev_delta": -0.12,
+      "why": [
+        "Availability flagged: 100% chance of playing (~86 min when playing)",
+        "Underlying output: 0.33 combined xG+xA per 90 minutes"
       ]
     }
   ]
