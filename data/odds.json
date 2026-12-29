@@ -1,176 +1,168 @@
 {
-  "generated_at": "2026-12-25T12:46:05.519731+00:00",
+  "generated_at": "2026-12-29T14:07:44.328450+00:00",
   "source": "the-odds-api",
-  "events_fetched": 21,
-  "fixtures_matched": 21,
+  "events_fetched": 20,
+  "fixtures_matched": 20,
   "fixtures": {
-    "161": {
-      "clean_sheet_prob_home": 0.316,
-      "clean_sheet_prob_away": 0.207,
-      "expected_conceded_home": 1.152,
-      "expected_conceded_away": 1.575,
-      "attack_mult_home": 1.086,
-      "attack_mult_away": 0.795
-    },
-    "170": {
-      "clean_sheet_prob_home": 0.298,
-      "clean_sheet_prob_away": 0.22,
-      "expected_conceded_home": 1.211,
-      "expected_conceded_away": 1.514,
-      "attack_mult_home": 1.044,
-      "attack_mult_away": 0.835
-    },
-    "167": {
-      "clean_sheet_prob_home": 0.149,
-      "clean_sheet_prob_away": 0.396,
-      "expected_conceded_home": 1.907,
-      "expected_conceded_away": 0.927,
-      "attack_mult_home": 0.639,
-      "attack_mult_away": 1.315
-    },
-    "165": {
-      "clean_sheet_prob_home": 0.169,
-      "clean_sheet_prob_away": 0.365,
-      "expected_conceded_home": 1.779,
-      "expected_conceded_away": 1.008,
-      "attack_mult_home": 0.695,
-      "attack_mult_away": 1.227
-    },
-    "164": {
-      "clean_sheet_prob_home": 0.428,
-      "clean_sheet_prob_away": 0.177,
-      "expected_conceded_home": 0.848,
-      "expected_conceded_away": 1.729,
-      "attack_mult_home": 1.193,
-      "attack_mult_away": 0.585
-    },
-    "166": {
-      "clean_sheet_prob_home": 0.119,
-      "clean_sheet_prob_away": 0.443,
-      "expected_conceded_home": 2.126,
-      "expected_conceded_away": 0.815,
-      "attack_mult_home": 0.562,
-      "attack_mult_away": 1.467
-    },
-    "169": {
-      "clean_sheet_prob_home": 0.124,
-      "clean_sheet_prob_away": 0.25,
-      "expected_conceded_home": 2.091,
-      "expected_conceded_away": 1.388,
-      "attack_mult_home": 0.957,
-      "attack_mult_away": 1.442
-    },
-    "162": {
-      "clean_sheet_prob_home": 0.107,
-      "clean_sheet_prob_away": 0.311,
-      "expected_conceded_home": 2.235,
-      "expected_conceded_away": 1.169,
-      "attack_mult_home": 0.806,
-      "attack_mult_away": 1.542
-    },
-    "168": {
-      "clean_sheet_prob_home": 0.304,
-      "clean_sheet_prob_away": 0.184,
-      "expected_conceded_home": 1.19,
-      "expected_conceded_away": 1.69,
-      "attack_mult_home": 1.166,
-      "attack_mult_away": 0.821
-    },
-    "163": {
-      "clean_sheet_prob_home": 0.098,
-      "clean_sheet_prob_away": 0.518,
-      "expected_conceded_home": 2.325,
-      "expected_conceded_away": 0.658,
-      "attack_mult_home": 0.454,
-      "attack_mult_away": 1.603
-    },
     "180": {
-      "clean_sheet_prob_home": 0.259,
-      "clean_sheet_prob_away": 0.244,
-      "expected_conceded_home": 1.351,
-      "expected_conceded_away": 1.412,
-      "attack_mult_home": 0.974,
-      "attack_mult_away": 0.932
+      "clean_sheet_prob_home": 0.209,
+      "clean_sheet_prob_away": 0.29,
+      "expected_conceded_home": 1.566,
+      "expected_conceded_away": 1.237,
+      "attack_mult_home": 0.853,
+      "attack_mult_away": 1.08
     },
     "176": {
-      "clean_sheet_prob_home": 0.168,
-      "clean_sheet_prob_away": 0.468,
-      "expected_conceded_home": 1.781,
-      "expected_conceded_away": 0.76,
-      "attack_mult_home": 0.524,
-      "attack_mult_away": 1.229
+      "clean_sheet_prob_home": 0.177,
+      "clean_sheet_prob_away": 0.422,
+      "expected_conceded_home": 1.733,
+      "expected_conceded_away": 0.863,
+      "attack_mult_home": 0.595,
+      "attack_mult_away": 1.195
     },
     "174": {
-      "clean_sheet_prob_home": 0.14,
-      "clean_sheet_prob_away": 0.389,
-      "expected_conceded_home": 1.965,
-      "expected_conceded_away": 0.945,
-      "attack_mult_home": 0.652,
-      "attack_mult_away": 1.355
+      "clean_sheet_prob_home": 0.127,
+      "clean_sheet_prob_away": 0.398,
+      "expected_conceded_home": 2.062,
+      "expected_conceded_away": 0.922,
+      "attack_mult_home": 0.636,
+      "attack_mult_away": 1.422
     },
     "175": {
-      "clean_sheet_prob_home": 0.135,
-      "clean_sheet_prob_away": 0.464,
-      "expected_conceded_home": 2.004,
-      "expected_conceded_away": 0.769,
-      "attack_mult_home": 0.53,
-      "attack_mult_away": 1.382
+      "clean_sheet_prob_home": 0.118,
+      "clean_sheet_prob_away": 0.52,
+      "expected_conceded_home": 2.137,
+      "expected_conceded_away": 0.653,
+      "attack_mult_home": 0.45,
+      "attack_mult_away": 1.474
     },
     "173": {
-      "clean_sheet_prob_home": 0.174,
-      "clean_sheet_prob_away": 0.318,
-      "expected_conceded_home": 1.748,
-      "expected_conceded_away": 1.145,
-      "attack_mult_home": 0.79,
-      "attack_mult_away": 1.206
+      "clean_sheet_prob_home": 0.178,
+      "clean_sheet_prob_away": 0.304,
+      "expected_conceded_home": 1.726,
+      "expected_conceded_away": 1.192,
+      "attack_mult_home": 0.822,
+      "attack_mult_away": 1.19
     },
     "172": {
-      "clean_sheet_prob_home": 0.159,
-      "clean_sheet_prob_away": 0.332,
-      "expected_conceded_home": 1.837,
-      "expected_conceded_away": 1.104,
-      "attack_mult_home": 0.761,
-      "attack_mult_away": 1.267
+      "clean_sheet_prob_home": 0.152,
+      "clean_sheet_prob_away": 0.36,
+      "expected_conceded_home": 1.882,
+      "expected_conceded_away": 1.022,
+      "attack_mult_home": 0.705,
+      "attack_mult_away": 1.298
     },
     "178": {
-      "clean_sheet_prob_home": 0.434,
-      "clean_sheet_prob_away": 0.141,
-      "expected_conceded_home": 0.835,
-      "expected_conceded_away": 1.96,
-      "attack_mult_home": 1.352,
-      "attack_mult_away": 0.576
+      "clean_sheet_prob_home": 0.435,
+      "clean_sheet_prob_away": 0.126,
+      "expected_conceded_home": 0.832,
+      "expected_conceded_away": 2.072,
+      "attack_mult_home": 1.429,
+      "attack_mult_away": 0.574
     },
     "179": {
-      "clean_sheet_prob_home": 0.32,
-      "clean_sheet_prob_away": 0.203,
-      "expected_conceded_home": 1.139,
-      "expected_conceded_away": 1.596,
-      "attack_mult_home": 1.101,
-      "attack_mult_away": 0.786
+      "clean_sheet_prob_home": 0.321,
+      "clean_sheet_prob_away": 0.2,
+      "expected_conceded_home": 1.135,
+      "expected_conceded_away": 1.611,
+      "attack_mult_home": 1.111,
+      "attack_mult_away": 0.783
     },
     "171": {
-      "clean_sheet_prob_home": 0.155,
-      "clean_sheet_prob_away": 0.178,
-      "expected_conceded_home": 1.867,
-      "expected_conceded_away": 1.724,
-      "attack_mult_home": 1.189,
-      "attack_mult_away": 1.287
+      "clean_sheet_prob_home": 0.168,
+      "clean_sheet_prob_away": 0.172,
+      "expected_conceded_home": 1.786,
+      "expected_conceded_away": 1.759,
+      "attack_mult_home": 1.213,
+      "attack_mult_away": 1.232
     },
     "177": {
-      "clean_sheet_prob_home": 0.138,
-      "clean_sheet_prob_away": 0.37,
-      "expected_conceded_home": 1.978,
-      "expected_conceded_away": 0.995,
-      "attack_mult_home": 0.686,
-      "attack_mult_away": 1.364
+      "clean_sheet_prob_home": 0.143,
+      "clean_sheet_prob_away": 0.452,
+      "expected_conceded_home": 1.941,
+      "expected_conceded_away": 0.794,
+      "attack_mult_home": 0.548,
+      "attack_mult_away": 1.339
+    },
+    "186": {
+      "clean_sheet_prob_home": 0.414,
+      "clean_sheet_prob_away": 0.185,
+      "expected_conceded_home": 0.883,
+      "expected_conceded_away": 1.687,
+      "attack_mult_home": 1.164,
+      "attack_mult_away": 0.609
+    },
+    "184": {
+      "clean_sheet_prob_home": 0.434,
+      "clean_sheet_prob_away": 0.164,
+      "expected_conceded_home": 0.835,
+      "expected_conceded_away": 1.809,
+      "attack_mult_home": 1.247,
+      "attack_mult_away": 0.576
+    },
+    "181": {
+      "clean_sheet_prob_home": 0.586,
+      "clean_sheet_prob_away": 0.052,
+      "expected_conceded_home": 0.534,
+      "expected_conceded_away": 2.951,
+      "attack_mult_home": 2.036,
+      "attack_mult_away": 0.368
+    },
+    "183": {
+      "clean_sheet_prob_home": 0.425,
+      "clean_sheet_prob_away": 0.145,
+      "expected_conceded_home": 0.855,
+      "expected_conceded_away": 1.934,
+      "attack_mult_home": 1.334,
+      "attack_mult_away": 0.59
+    },
+    "187": {
+      "clean_sheet_prob_home": 0.441,
+      "clean_sheet_prob_away": 0.058,
+      "expected_conceded_home": 0.819,
+      "expected_conceded_away": 2.853,
+      "attack_mult_home": 1.968,
+      "attack_mult_away": 0.565
+    },
+    "189": {
+      "clean_sheet_prob_home": 0.404,
+      "clean_sheet_prob_away": 0.192,
+      "expected_conceded_home": 0.906,
+      "expected_conceded_away": 1.652,
+      "attack_mult_home": 1.14,
+      "attack_mult_away": 0.624
     },
     "190": {
-      "clean_sheet_prob_home": 0.366,
-      "clean_sheet_prob_away": 0.194,
-      "expected_conceded_home": 1.006,
-      "expected_conceded_away": 1.64,
-      "attack_mult_home": 1.131,
-      "attack_mult_away": 0.694
+      "clean_sheet_prob_home": 0.395,
+      "clean_sheet_prob_away": 0.221,
+      "expected_conceded_home": 0.93,
+      "expected_conceded_away": 1.51,
+      "attack_mult_home": 1.041,
+      "attack_mult_away": 0.641
+    },
+    "182": {
+      "clean_sheet_prob_home": 0.27,
+      "clean_sheet_prob_away": 0.201,
+      "expected_conceded_home": 1.31,
+      "expected_conceded_away": 1.603,
+      "attack_mult_home": 1.106,
+      "attack_mult_away": 0.903
+    },
+    "185": {
+      "clean_sheet_prob_home": 0.359,
+      "clean_sheet_prob_away": 0.172,
+      "expected_conceded_home": 1.025,
+      "expected_conceded_away": 1.762,
+      "attack_mult_home": 1.215,
+      "attack_mult_away": 0.707
+    },
+    "188": {
+      "clean_sheet_prob_home": 0.319,
+      "clean_sheet_prob_away": 0.106,
+      "expected_conceded_home": 1.142,
+      "expected_conceded_away": 2.241,
+      "attack_mult_home": 1.546,
+      "attack_mult_away": 0.788
     }
   }
 }
