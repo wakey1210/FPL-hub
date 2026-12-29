@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T22:31:31.852011+00:00",
+  "generated_at": "2026-12-29T23:12:47.447659+00:00",
   "risers_today": [
     {
       "id": 6,
@@ -9,8 +9,8 @@
       "now_cost": 60,
       "cost_change_today": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 2163,
-      "transfers_out_event": 213
+      "transfers_in_event": 2468,
+      "transfers_out_event": 251
     },
     {
       "id": 88,
@@ -20,8 +20,8 @@
       "now_cost": 46,
       "cost_change_today": 1,
       "cost_change_event": 0,
-      "transfers_in_event": 618,
-      "transfers_out_event": 470
+      "transfers_in_event": 689,
+      "transfers_out_event": 546
     }
   ],
   "fallers_today": [
@@ -33,7 +33,7 @@
       "now_cost": 39,
       "cost_change_today": -1,
       "cost_change_event": 0,
-      "transfers_in_event": 13,
+      "transfers_in_event": 15,
       "transfers_out_event": 10
     },
     {
@@ -44,8 +44,8 @@
       "now_cost": 41,
       "cost_change_today": -1,
       "cost_change_event": 0,
-      "transfers_in_event": 925,
-      "transfers_out_event": 456
+      "transfers_in_event": 1079,
+      "transfers_out_event": 523
     },
     {
       "id": 242,
@@ -55,8 +55,8 @@
       "now_cost": 54,
       "cost_change_today": -1,
       "cost_change_event": 0,
-      "transfers_in_event": 46,
-      "transfers_out_event": 42
+      "transfers_in_event": 56,
+      "transfers_out_event": 52
     },
     {
       "id": 569,
@@ -66,8 +66,8 @@
       "now_cost": 55,
       "cost_change_today": -1,
       "cost_change_event": 0,
-      "transfers_in_event": 32,
-      "transfers_out_event": 204
+      "transfers_in_event": 37,
+      "transfers_out_event": 235
     },
     {
       "id": 313,
@@ -88,8 +88,8 @@
       "now_cost": 48,
       "cost_change_today": -1,
       "cost_change_event": 0,
-      "transfers_in_event": 22,
-      "transfers_out_event": 64
+      "transfers_in_event": 26,
+      "transfers_out_event": 73
     },
     {
       "id": 535,
@@ -100,42 +100,31 @@
       "cost_change_today": -1,
       "cost_change_event": 0,
       "transfers_in_event": 0,
-      "transfers_out_event": 10
+      "transfers_out_event": 13
     }
   ],
   "watchlist": [
+    {
+      "id": 598,
+      "web_name": "Elvedi",
+      "team_short": "LEE",
+      "position": "DEF",
+      "bucket": "rising",
+      "transfers_in_event": 2600,
+      "transfers_out_event": 125,
+      "cost_change_event": 0,
+      "now_cost": 45
+    },
     {
       "id": 587,
       "web_name": "Rulli",
       "team_short": "MCI",
       "position": "GKP",
       "bucket": "rising",
-      "transfers_in_event": 266,
-      "transfers_out_event": 14,
+      "transfers_in_event": 357,
+      "transfers_out_event": 16,
       "cost_change_event": 0,
       "now_cost": 49
-    },
-    {
-      "id": 688,
-      "web_name": "Wright",
-      "team_short": "LIV",
-      "position": "FWD",
-      "bucket": "rising",
-      "transfers_in_event": 37,
-      "transfers_out_event": 6,
-      "cost_change_event": 0,
-      "now_cost": 45
-    },
-    {
-      "id": 614,
-      "web_name": "Hadjam",
-      "team_short": "BHA",
-      "position": "DEF",
-      "bucket": "rising",
-      "transfers_in_event": 33,
-      "transfers_out_event": 8,
-      "cost_change_event": 0,
-      "now_cost": 45
     },
     {
       "id": 671,
@@ -143,10 +132,32 @@
       "team_short": "TOT",
       "position": "GKP",
       "bucket": "rising",
-      "transfers_in_event": 25,
+      "transfers_in_event": 35,
       "transfers_out_event": 3,
       "cost_change_event": 0,
       "now_cost": 39
+    },
+    {
+      "id": 614,
+      "web_name": "Hadjam",
+      "team_short": "BHA",
+      "position": "DEF",
+      "bucket": "rising",
+      "transfers_in_event": 39,
+      "transfers_out_event": 8,
+      "cost_change_event": 0,
+      "now_cost": 45
+    },
+    {
+      "id": 688,
+      "web_name": "Wright",
+      "team_short": "LIV",
+      "position": "FWD",
+      "bucket": "rising",
+      "transfers_in_event": 38,
+      "transfers_out_event": 8,
+      "cost_change_event": 0,
+      "now_cost": 45
     }
   ]
 }
