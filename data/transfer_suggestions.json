@@ -118,8 +118,8 @@
         ],
         "cost_change_event": 0,
         "cost_change_start": 0,
-        "transfers_in_event": 983,
-        "transfers_out_event": 8397,
+        "transfers_in_event": 1234,
+        "transfers_out_event": 10670,
         "code": 466075,
         "team_code": 3,
         "clean_sheets": 6,
@@ -230,8 +230,8 @@
         ],
         "cost_change_event": 0,
         "cost_change_start": 3,
-        "transfers_in_event": 880,
-        "transfers_out_event": 1274,
+        "transfers_in_event": 1068,
+        "transfers_out_event": 1630,
         "code": 483067,
         "team_code": 91,
         "clean_sheets": 5,
@@ -356,8 +356,8 @@
         ],
         "cost_change_event": 0,
         "cost_change_start": 0,
-        "transfers_in_event": 119,
-        "transfers_out_event": 445,
+        "transfers_in_event": 154,
+        "transfers_out_event": 576,
         "code": 80201,
         "team_code": 54,
         "clean_sheets": 3,
@@ -468,15 +468,15 @@
         ],
         "cost_change_event": 0,
         "cost_change_start": 2,
-        "transfers_in_event": 3330,
-        "transfers_out_event": 838,
+        "transfers_in_event": 4489,
+        "transfers_out_event": 1028,
         "code": 432720,
         "team_code": 2,
         "clean_sheets": 8,
         "goals_conceded": 14,
         "saves": 58,
         "starts": 18,
-        "expected_goals_conceded": 19.78
+        "expected_goals_conceded": 19.76
       }
     },
     {
@@ -594,8 +594,8 @@
         ],
         "cost_change_event": 0,
         "cost_change_start": 7,
-        "transfers_in_event": 8194,
-        "transfers_out_event": 3390,
+        "transfers_in_event": 10420,
+        "transfers_out_event": 4308,
         "code": 201666,
         "team_code": 4,
         "clean_sheets": 4,
@@ -706,8 +706,8 @@
         ],
         "cost_change_event": 0,
         "cost_change_start": -1,
-        "transfers_in_event": 3295,
-        "transfers_out_event": 998,
+        "transfers_in_event": 4171,
+        "transfers_out_event": 1258,
         "code": 424876,
         "team_code": 14,
         "clean_sheets": 6,
@@ -832,8 +832,8 @@
         ],
         "cost_change_event": 0,
         "cost_change_start": 5,
-        "transfers_in_event": 3237,
-        "transfers_out_event": 2311,
+        "transfers_in_event": 4078,
+        "transfers_out_event": 2949,
         "code": 489639,
         "team_code": 36,
         "clean_sheets": 11,
@@ -944,22 +944,22 @@
         ],
         "cost_change_event": 0,
         "cost_change_start": 2,
-        "transfers_in_event": 3330,
-        "transfers_out_event": 838,
+        "transfers_in_event": 4489,
+        "transfers_out_event": 1028,
         "code": 432720,
         "team_code": 2,
         "clean_sheets": 8,
         "goals_conceded": 14,
         "saves": 58,
         "starts": 18,
-        "expected_goals_conceded": 19.78
+        "expected_goals_conceded": 19.76
       }
     },
     {
       "out_id": 366,
       "in_id": 368,
       "ev_delta": 2.16,
-      "cost_delta": -10,
+      "cost_delta": -9,
       "net_gain": 2.16,
       "uses_hit": false,
       "rationale": [
@@ -967,13 +967,13 @@
         "Underlying output: 0.58 combined xG+xA per 90 minutes",
         "+2.2 EV over Wirtz across the next 6 gameweeks"
       ],
-      "out_sell_price": 79,
+      "out_sell_price": 78,
       "out": {
         "id": 366,
         "web_name": "Wirtz",
         "team_short": "LIV",
         "position": "MID",
-        "now_cost": 81,
+        "now_cost": 80,
         "selected_by_percent": 35.0,
         "status": "a",
         "news": "",
@@ -998,7 +998,7 @@
             "attack_mult": 1.232,
             "cs_prob": 0.172,
             "expected_conceded": 1.759,
-            "ml_points": 3.7
+            "ml_points": 3.69
           },
           {
             "event": 19,
@@ -1009,7 +1009,7 @@
             "attack_mult": 1.968,
             "cs_prob": 0.471,
             "expected_conceded": 0.819,
-            "ml_points": 6.63
+            "ml_points": 6.82
           },
           {
             "event": 20,
@@ -1020,7 +1020,7 @@
             "attack_mult": 1.0,
             "cs_prob": 0.245,
             "expected_conceded": 1.192,
-            "ml_points": 3.89
+            "ml_points": 3.88
           },
           {
             "event": 21,
@@ -1031,7 +1031,7 @@
             "attack_mult": 1.146,
             "cs_prob": 0.338,
             "expected_conceded": 0.972,
-            "ml_points": 5.65
+            "ml_points": 5.74
           },
           {
             "event": 22,
@@ -1042,7 +1042,7 @@
             "attack_mult": 1.0,
             "cs_prob": 0.245,
             "expected_conceded": 1.192,
-            "ml_points": 3.89
+            "ml_points": 3.88
           },
           {
             "event": 23,
@@ -1053,7 +1053,7 @@
             "attack_mult": 1.0,
             "cs_prob": 0.275,
             "expected_conceded": 1.192,
-            "ml_points": 4.29
+            "ml_points": 4.28
           }
         ],
         "xg90": 0.2435,
@@ -1061,17 +1061,17 @@
         "dc90": 7.543,
         "saves90": 0.0,
         "dc_prob": 0.1886,
-        "ml_ev": 28.05,
+        "ml_ev": 28.29,
         "ml_uncertainty": 3.11,
         "ml_why": [
           "price",
           "clean-sheet probability",
           "expected goals per 90"
         ],
-        "cost_change_event": 0,
-        "cost_change_start": 6,
-        "transfers_in_event": 5522,
-        "transfers_out_event": 5167,
+        "cost_change_event": -1,
+        "cost_change_start": 5,
+        "transfers_in_event": 7118,
+        "transfers_out_event": 6612,
         "code": 494595,
         "team_code": 14,
         "clean_sheets": 6,
@@ -1182,8 +1182,8 @@
         ],
         "cost_change_event": 0,
         "cost_change_start": -1,
-        "transfers_in_event": 3295,
-        "transfers_out_event": 998,
+        "transfers_in_event": 4171,
+        "transfers_out_event": 1258,
         "code": 424876,
         "team_code": 14,
         "clean_sheets": 6,

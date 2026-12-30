@@ -1,6 +1,92 @@
 {
-  "generated_at": "2026-12-29T23:12:47.447659+00:00",
+  "generated_at": "2026-12-30T03:00:01.188033+00:00",
   "has_previous": true,
-  "risers": [],
-  "fallers": []
+  "risers": [
+    {
+      "id": 286,
+      "web_name": "Belloumi",
+      "team_short": "HUL",
+      "position": "MID",
+      "now_cost": 50,
+      "prev_ev": 20.18,
+      "current_ev": 20.38,
+      "ev_delta": 0.2,
+      "why": [
+        "Availability flagged: 100% chance of playing (~75 min when playing)",
+        "Underlying output: 0.34 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 347,
+      "web_name": "Nmecha",
+      "team_short": "LEE",
+      "position": "FWD",
+      "now_cost": 52,
+      "prev_ev": 6.95,
+      "current_ev": 7.14,
+      "ev_delta": 0.19,
+      "why": [
+        "Availability flagged: 100% chance of playing (~95 min when playing)",
+        "Capped upside: 0.65 xGI/90 is strong, but rarely reaching 60' limits defensive/clean-sheet/bonus points"
+      ]
+    },
+    {
+      "id": 335,
+      "web_name": "Stach",
+      "team_short": "LEE",
+      "position": "MID",
+      "now_cost": 59,
+      "prev_ev": 13.44,
+      "current_ev": 13.59,
+      "ev_delta": 0.15,
+      "why": [
+        "Availability flagged: 100% chance of playing (~85 min when playing)",
+        "Underlying output: 0.31 combined xG+xA per 90 minutes"
+      ]
+    },
+    {
+      "id": 330,
+      "web_name": "Bogle",
+      "team_short": "LEE",
+      "position": "DEF",
+      "now_cost": 49,
+      "prev_ev": 24.82,
+      "current_ev": 24.86,
+      "ev_delta": 0.04,
+      "why": [
+        "Availability flagged: 100% chance of playing (~87 min when playing)",
+        "33% average clean-sheet chance over the next 6 GWs"
+      ]
+    },
+    {
+      "id": 397,
+      "web_name": "Semenyo",
+      "team_short": "MCI",
+      "position": "MID",
+      "now_cost": 81,
+      "prev_ev": 15.44,
+      "current_ev": 15.45,
+      "ev_delta": 0.01,
+      "why": [
+        "Availability flagged: 100% chance of playing (~87 min when playing)",
+        "Underlying output: 0.38 combined xG+xA per 90 minutes"
+      ]
+    }
+  ],
+  "fallers": [
+    {
+      "id": 617,
+      "web_name": "Cho",
+      "team_short": "HUL",
+      "position": "MID",
+      "now_cost": 50,
+      "prev_ev": 5.14,
+      "current_ev": 5.09,
+      "ev_delta": -0.05,
+      "why": [
+        "Availability flagged: 100% chance of playing (~75 min when playing)",
+        "Underlying output: 0.29 combined xG+xA per 90 minutes"
+      ]
+    }
+  ]
 }
