@@ -1,217 +1,77 @@
 {
-  "generated_at": "2027-01-01T23:46:08.850465+00:00",
+  "generated_at": "2027-01-02T05:15:58.969889+00:00",
   "has_previous": true,
   "risers": [
     {
-      "id": 260,
-      "web_name": "Wilson",
-      "team_short": "LEE",
+      "id": 12,
+      "web_name": "Saka",
+      "team_short": "ARS",
       "position": "MID",
-      "now_cost": 61,
-      "prev_ev": 12.48,
-      "current_ev": 12.71,
-      "ev_delta": 0.23,
+      "now_cost": 94,
+      "prev_ev": 0.0,
+      "current_ev": 12.97,
+      "ev_delta": 12.97,
       "why": [
-        "Availability flagged: 100% chance of playing (~88 min when playing)",
-        "Underlying output: 0.35 combined xG+xA per 90 minutes"
+        "Availability flagged: Thigh injury - 50% chance of playing (~87 min when playing)",
+        "Capped upside: 0.81 xGI/90 is strong, but rarely reaching 60' limits defensive/clean-sheet/bonus points"
       ]
     },
     {
-      "id": 334,
-      "web_name": "Muharemovi\u0107",
-      "team_short": "LEE",
-      "position": "DEF",
-      "now_cost": 56,
-      "prev_ev": 21.05,
-      "current_ev": 21.12,
-      "ev_delta": 0.07,
-      "why": [
-        "Expected to start (a regular starter based on recent form) (~75 min when playing)",
-        "31% average clean-sheet chance over the next 6 GWs"
-      ]
-    },
-    {
-      "id": 335,
-      "web_name": "Stach",
-      "team_short": "LEE",
-      "position": "MID",
-      "now_cost": 59,
-      "prev_ev": 13.31,
-      "current_ev": 13.37,
-      "ev_delta": 0.06,
-      "why": [
-        "Availability flagged: 100% chance of playing (~85 min when playing)",
-        "Underlying output: 0.32 combined xG+xA per 90 minutes"
-      ]
-    },
-    {
-      "id": 226,
-      "web_name": "Pickford",
+      "id": 243,
+      "web_name": "Alcaraz",
       "team_short": "EVE",
-      "position": "GKP",
-      "now_cost": 54,
-      "prev_ev": 17.63,
-      "current_ev": 17.66,
+      "position": "MID",
+      "now_cost": 47,
+      "prev_ev": 5.73,
+      "current_ev": 5.76,
       "ev_delta": 0.03,
       "why": [
-        "Expected to start (a regular starter based on recent form) (~90 min when playing)",
-        "2.8 saves per 90 minutes"
-      ]
-    },
-    {
-      "id": 346,
-      "web_name": "Calvert-Lewin",
-      "team_short": "LEE",
-      "position": "FWD",
-      "now_cost": 66,
-      "prev_ev": 31.61,
-      "current_ev": 31.62,
-      "ev_delta": 0.01,
-      "why": [
-        "Availability flagged: 100% chance of playing (~88 min when playing)",
-        "Underlying output: 0.77 combined xG+xA per 90 minutes"
+        "Expected to start (a fringe player based on recent form) (~95 min when playing)",
+        "Underlying output: 0.36 combined xG+xA per 90 minutes"
       ]
     }
   ],
   "fallers": [
     {
-      "id": 244,
-      "web_name": "Armstrong",
-      "team_short": "EVE",
-      "position": "MID",
-      "now_cost": 50,
-      "prev_ev": 16.05,
-      "current_ev": 0.0,
-      "ev_delta": -16.05,
-      "why": [
-        "Availability flagged: Suspended until 16 Jan",
-        "Underlying output: 0.16 combined xG+xA per 90 minutes"
-      ]
-    },
-    {
-      "id": 331,
-      "web_name": "Gudmundsson",
-      "team_short": "LEE",
-      "position": "DEF",
-      "now_cost": 45,
-      "prev_ev": 14.91,
-      "current_ev": 13.06,
-      "ev_delta": -1.85,
-      "why": [
-        "Availability flagged: 100% chance of playing (~85 min when playing)",
-        "31% average clean-sheet chance over the next 6 GWs"
-      ]
-    },
-    {
-      "id": 330,
-      "web_name": "Bogle",
-      "team_short": "LEE",
-      "position": "DEF",
-      "now_cost": 50,
-      "prev_ev": 25.19,
-      "current_ev": 24.53,
-      "ev_delta": -0.66,
-      "why": [
-        "Availability flagged: 100% chance of playing (~87 min when playing)",
-        "31% average clean-sheet chance over the next 6 GWs"
-      ]
-    },
-    {
-      "id": 598,
-      "web_name": "Elvedi",
-      "team_short": "LEE",
-      "position": "DEF",
-      "now_cost": 46,
-      "prev_ev": 17.37,
-      "current_ev": 16.77,
-      "ev_delta": -0.6,
-      "why": [
-        "Availability flagged: 100% chance of playing (~75 min when playing)",
-        "31% average clean-sheet chance over the next 6 GWs"
-      ]
-    },
-    {
-      "id": 230,
-      "web_name": "Branthwaite",
-      "team_short": "EVE",
-      "position": "DEF",
-      "now_cost": 55,
-      "prev_ev": 16.83,
-      "current_ev": 16.3,
-      "ev_delta": -0.53,
-      "why": [
-        "Availability flagged: Knee injury - 75% chance of playing (~91 min when playing)",
-        "26% average clean-sheet chance over the next 6 GWs"
-      ]
-    },
-    {
-      "id": 229,
-      "web_name": "Tarkowski",
-      "team_short": "EVE",
-      "position": "DEF",
-      "now_cost": 61,
-      "prev_ev": 15.77,
-      "current_ev": 15.25,
-      "ev_delta": -0.52,
-      "why": [
-        "Availability flagged: 100% chance of playing (~90 min when playing)",
-        "26% average clean-sheet chance over the next 6 GWs"
-      ]
-    },
-    {
-      "id": 249,
-      "web_name": "Barry",
-      "team_short": "EVE",
-      "position": "FWD",
-      "now_cost": 56,
-      "prev_ev": 26.35,
-      "current_ev": 25.88,
-      "ev_delta": -0.47,
-      "why": [
-        "Expected to start (a regular starter based on recent form) (~90 min when playing)",
-        "Underlying output: 0.68 combined xG+xA per 90 minutes"
-      ]
-    },
-    {
-      "id": 338,
-      "web_name": "Ampadu",
-      "team_short": "LEE",
+      "id": 543,
+      "web_name": "Diarra",
+      "team_short": "SUN",
       "position": "MID",
       "now_cost": 53,
-      "prev_ev": 17.87,
-      "current_ev": 17.41,
-      "ev_delta": -0.46,
+      "prev_ev": 5.13,
+      "current_ev": 0.0,
+      "ev_delta": -5.13,
       "why": [
-        "Availability flagged: 100% chance of playing (~89 min when playing)",
-        "Underlying output: 0.11 combined xG+xA per 90 minutes"
+        "Availability flagged: Unspecified injury - Unknown return date",
+        "Underlying output: 0.30 combined xG+xA per 90 minutes"
       ]
     },
     {
-      "id": 345,
-      "web_name": "Tanaka",
+      "id": 137,
+      "web_name": "Tzimas",
+      "team_short": "BHA",
+      "position": "FWD",
+      "now_cost": 54,
+      "prev_ev": 0.96,
+      "current_ev": 0.0,
+      "ev_delta": -0.96,
+      "why": [
+        "Availability flagged: Lack of match fitness - Expected back 5 Jan",
+        "Average run of fixtures (avg FDR 2.8 over next 6 GWs)"
+      ]
+    },
+    {
+      "id": 336,
+      "web_name": "Okafor",
       "team_short": "LEE",
       "position": "MID",
-      "now_cost": 49,
-      "prev_ev": 19.67,
-      "current_ev": 19.22,
-      "ev_delta": -0.45,
+      "now_cost": 56,
+      "prev_ev": 15.0,
+      "current_ev": 14.84,
+      "ev_delta": -0.16,
       "why": [
-        "Expected to start (a regular starter based on recent form) (~93 min when playing)",
-        "Underlying output: 0.20 combined xG+xA per 90 minutes"
-      ]
-    },
-    {
-      "id": 239,
-      "web_name": "Garner",
-      "team_short": "EVE",
-      "position": "MID",
-      "now_cost": 60,
-      "prev_ev": 19.61,
-      "current_ev": 19.18,
-      "ev_delta": -0.43,
-      "why": [
-        "Availability flagged: 100% chance of playing (~90 min when playing)",
-        "Underlying output: 0.24 combined xG+xA per 90 minutes"
+        "Availability flagged: 100% chance of playing (~82 min when playing)",
+        "Underlying output: 0.31 combined xG+xA per 90 minutes"
       ]
     }
   ]
